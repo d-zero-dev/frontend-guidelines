@@ -943,7 +943,7 @@ __metadata:
     "@d-zero/prettier-config": "npm:5.1.1"
     "@d-zero/release-automation": "npm:0.1.4"
     "@d-zero/textlint-config": "npm:5.1.2"
-    "@d-zero/tsconfig": "npm:2.0.0"
+    "@d-zero/tsconfig": "npm:2.0.1"
     husky: "npm:9.1.7"
     mermaid: "npm:11.17.2"
     npm-run-all2: "npm:9.1.0"
@@ -999,14 +999,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/tsconfig@npm:2.0.0":
-  version: 2.0.0
-  resolution: "@d-zero/tsconfig@npm:2.0.0"
+"@d-zero/tsconfig@npm:2.0.1":
+  version: 2.0.1
+  resolution: "@d-zero/tsconfig@npm:2.0.1"
   dependencies:
-    "@tsconfig/node-lts": "npm:24.0.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@tsconfig/strictest": "npm:2.0.8"
-  checksum: 10c0/70304b454145c976d985264a0d4e4eaaf47dde4b52ab7fe334e6e170a1c2bca83bcdb18baefbff02104737d5dd65397bfc8cb514fb0717fda2d51f84f3bb8002
+    "@tsconfig/node-lts": "npm:24.0.1"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@tsconfig/strictest": "npm:2.0.9"
+  checksum: 10c0/6802e16cd758b6f50522a980ed25084a5606d71d9eabb119d17fcbfcb3be4846c7b3ac670f3d7a5a0c0566ff46c258e726ed4b340548c99e7e417dfd4d98a786
   languageName: node
   linkType: hard
 
@@ -2114,24 +2114,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node-lts@npm:24.0.0":
-  version: 24.0.0
-  resolution: "@tsconfig/node-lts@npm:24.0.0"
-  checksum: 10c0/63f5e2c576d4beb19e92ce32b22b132b013b66327137d7c54ee15f9b19812e2ed81bcc5d16ce32450ac7114e774d57100cabd4442571827ed50bfba58aaded0e
+"@tsconfig/node-lts@npm:24.0.1":
+  version: 24.0.1
+  resolution: "@tsconfig/node-lts@npm:24.0.1"
+  checksum: 10c0/deb49f9e960627d9c3eb33816dbe1bb158d52adce41567385042d465dca562ab1caad354f7d22081b65333c7e37889baee67519093aba0920cfa040ab4acbeb0
   languageName: node
   linkType: hard
 
-"@tsconfig/recommended@npm:1.0.13":
-  version: 1.0.13
-  resolution: "@tsconfig/recommended@npm:1.0.13"
-  checksum: 10c0/b0fae7ff8243621da68cd7a259499e1fd536e1aa3b3e3be233d30ab8d5bf046ec3dcc4ff68fc640435f421575e41e56bc735f61a1fe8a47b4475f3f2bf5ed882
+"@tsconfig/recommended@npm:1.0.14":
+  version: 1.0.14
+  resolution: "@tsconfig/recommended@npm:1.0.14"
+  checksum: 10c0/cc0c19807b5a11d5de7a42ba400274a34d372f9ac3e012e0b48aa1fd6a0aa51834bb918795794d5cfd7fc1700d42e3268fd5799752812af7f59983e8da606993
   languageName: node
   linkType: hard
 
-"@tsconfig/strictest@npm:2.0.8":
-  version: 2.0.8
-  resolution: "@tsconfig/strictest@npm:2.0.8"
-  checksum: 10c0/96d7f1c6988c284886e7f2caea87415a6ebc779dc24c3f102cfa83b7d924da1363176b09c4600d11a1205bf2d819f35515c542a4bbcbe2fe13c1d7833376d203
+"@tsconfig/strictest@npm:2.0.9":
+  version: 2.0.9
+  resolution: "@tsconfig/strictest@npm:2.0.9"
+  checksum: 10c0/ac460a8660a79424d971a39501122e7be1824b0002480a0d294735ff0861bc0da17bf0f9e0ed442b7cdb38aef33dda1fafcbb32ca3d4a964047409448643ecc9
   languageName: node
   linkType: hard
 
