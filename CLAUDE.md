@@ -86,3 +86,5 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
 - `yarn add` する前にパッケージの信頼性（ダウンロード数、メンテナンス状況、既知の脆弱性）を確認する
 - `yarn add` する場合はバージョンを固定する（例: `yarn add foo@1.2.3`）
 - lockfile（yarn.lock）の手動編集は禁止
+
+<!-- verification of release-pr-verified; this pull request is never merged -->
