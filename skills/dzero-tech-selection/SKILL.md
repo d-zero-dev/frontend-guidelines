@@ -24,16 +24,16 @@ license: CC-BY-NC-SA-4.0
 
 ## 代表パターン対応表
 
-| 実装したいもの                                | 選定                                                                                 |
-| --------------------------------------------- | ------------------------------------------------------------------------------------ |
-| アコーディオン・開閉                          | `details` / `summary`                                                                |
-| モーダルダイアログ                            | `dialog` + `button command="show-modal"`                                             |
-| ポップオーバー・ツールチップ類                | `popover`属性 + `button command="toggle-popover"`                                   |
+| 実装したいもの                                | 選定                                                                               |
+| --------------------------------------------- | ---------------------------------------------------------------------------------- |
+| アコーディオン・開閉                          | `details` / `summary`                                                              |
+| モーダルダイアログ                            | `dialog` + `button command="show-modal"`                                           |
+| ポップオーバー・ツールチップ類                | `popover`属性 + `button command="toggle-popover"`                                  |
 | 要素の状態（無効・展開など）                  | ネイティブ属性 → ARIA 属性 → `data-*`属性 の優先順位（詳細は`dzero-html`）         |
-| ビューポート進入の検知                        | IntersectionObserver（`scroll`イベント監視は不可）                                  |
+| ビューポート進入の検知                        | IntersectionObserver（`scroll`イベント監視は不可）                                 |
 | 要素サイズ変更の検知                          | ResizeObserver（`resize`イベント・`setTimeout`監視は不可）                         |
-| ウィンドウ幅・メディアクエリ状態              | `window.matchMedia`（`resize`イベント監視は不可）                                   |
-| レスポンシブの画像出し分け                    | `picture`要素（`sp-only` / `pc-only`クラスの`img`二重配置は不可）                |
+| ウィンドウ幅・メディアクエリ状態              | `window.matchMedia`（`resize`イベント監視は不可）                                  |
+| レスポンシブの画像出し分け                    | `picture`要素（`sp-only` / `pc-only`クラスの`img`二重配置は不可）                  |
 | HTML 標準に存在しないコンポーネント（タブ等） | WAI-ARIA + [APG](https://www.w3.org/WAI/ARIA/apg/)準拠で実装（詳細は`dzero-a11y`） |
 
 WAI-ARIA を使うのは「HTML 標準では再現できないコンポーネントを作成するときのみ」（[HTML: アクセシビリティ](https://guidelines.d-zero.co.jp/html/accessibility.html)）。
