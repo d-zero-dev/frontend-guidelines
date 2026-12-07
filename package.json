@@ -24,7 +24,7 @@
 	},
 	"devDependencies": {
 		"@d-zero/cspell-config": "5.1.4",
-		"@d-zero/eslint-config": "5.1.3",
+		"@d-zero/eslint-config": "5.1.4",
 		"@d-zero/lint-staged-config": "5.1.4",
 		"@d-zero/prettier-config": "5.1.1",
 		"@d-zero/release-automation": "0.1.4",
