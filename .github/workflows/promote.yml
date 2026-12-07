@@ -1,12 +1,19 @@
 name: Promote
 
-# The Promotion PR. Every Monday, and on demand, a pull request brings dev to main when dev is ahead.
-# It comes from a branch cut from the head of dev (promote/<sha>), so that the approvals stay valid
-# while Renovate keeps merging into dev. Merging it publishes the site (pages.yml).
+# The Promotion PR. Every Monday, and on demand, a pull request brings dev to main when dev holds
+# changes that main does not. It comes from a branch cut from the head of dev (promote/<sha>), so that
+# the approvals stay valid while Renovate keeps merging into dev. Merging it publishes the site (pages.yml).
+# When main moves (a documentation pull request, the Promotion PR itself) and dev takes it back
+# (sync-dev.yml), an open Promotion PR is behind main: it is closed and made again from the new head
+# of dev, the same way as rule 67 replaces an approved Release PR whose base moved.
+# While a release-blocker Issue is open (the Nightly fails), no Promotion PR is made (rule 33).
 on:
   schedule:
     - cron: '0 0 * * 1'
   workflow_dispatch:
+  workflow_run:
+    workflows: [Sync dev]
+    types: [completed]
 
 concurrency:
   group: promote
@@ -17,6 +24,7 @@ permissions:
 
 jobs:
   promote:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment: release-pr
     steps:
@@ -32,14 +40,28 @@ jobs:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: |
           set -euo pipefail
-          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --label release --state open --json number --jq '.[0].number // empty')
-          if [ -n "$open" ]; then
-            echo "#$open is already open" >> "$GITHUB_STEP_SUMMARY"
+          existing=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --label release --state open --json number,headRefName,headRefOid --jq '.[0] // empty')
+          if [ -n "$existing" ]; then
+            number=$(jq -r .number <<< "$existing")
+            head_ref=$(jq -r .headRefName <<< "$existing")
+            head_sha=$(jq -r .headRefOid <<< "$existing")
+            status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$head_sha...main" --jq .status)
+            if [ "$status" = behind ] || [ "$status" = identical ]; then
+              echo "#$number is open and holds main" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            gh pr close "$number" --repo "$GITHUB_REPOSITORY" --comment "main moved after this pull request was made (status: $status), so it is replaced by a new one made from the head of dev."
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$head_ref" > /dev/null || true
+            echo "closed #$number: main moved" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          blockers=$(gh issue list --repo "$GITHUB_REPOSITORY" --label release-blocker --state open --json number --jq 'length')
+          if [ "$blockers" != 0 ]; then
+            echo "$blockers release-blocker Issue(s) are open; no Promotion PR is made" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          ahead=$(gh api "repos/$GITHUB_REPOSITORY/compare/main...dev" --jq .ahead_by)
-          if [ "$ahead" = 0 ]; then
-            echo "dev is not ahead of main" >> "$GITHUB_STEP_SUMMARY"
+          files=$(gh api "repos/$GITHUB_REPOSITORY/compare/main...dev" --jq '.files | length')
+          if [ "$files" = 0 ]; then
+            echo "dev holds no change that main does not" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/dev" --jq .sha)
@@ -47,7 +69,7 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/git/refs" -X POST -f ref="refs/heads/$branch" -f sha="$sha" > /dev/null
           gh label create release --repo "$GITHUB_REPOSITORY" --color 0e8a16 --description "Brings dev to main" 2>/dev/null || true
           {
-            echo "Brings the head of dev (\`${sha:0:7}\`) to main: $ahead commits that main does not have."
+            echo "Brings the head of dev (\`${sha:0:7}\`) to main: $files changed files."
             echo
             echo "Merging this pull request publishes the site. It comes from the branch \`$branch\`, which does not move, so the approvals stay valid while dev changes."
           } > body.md
