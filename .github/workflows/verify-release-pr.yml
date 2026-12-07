@@ -1,0 +1,56 @@
+name: Verify Release PR
+
+# Rule 63 for a repository that publishes on every merge into main. Two pull requests may reach main:
+#   - the Promotion PR: made by the Release App, from a commit that dev already holds, so it carries
+#     only what passed the protections of dev;
+#   - a documentation pull request by a person: only Markdown, images and the sidebar of the site,
+#     which are not code that the build or the visitors run.
+# Anything else goes through dev and the Promotion PR. pull_request_target runs this file from main
+# and reads the pull request through the API; it never checks out the pull request.
+# The check name release-pr-verified is a required check of main.
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  release-pr-verified:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          RELEASE_APP_SLUG: ${{ vars.RELEASE_APP_SLUG }}
+        run: |
+          set -euo pipefail
+          if [ "$AUTHOR" = "${RELEASE_APP_SLUG}[bot]" ]; then
+            if [ "$HEAD_REPO" != "$GITHUB_REPOSITORY" ]; then
+              echo "the Promotion PR must come from this repository, not $HEAD_REPO" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$HEAD_SHA...dev" --jq .status)
+            if [ "$status" != ahead ] && [ "$status" != identical ]; then
+              echo "the head $HEAD_SHA of the Promotion PR is not in the history of dev (status: $status)" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            echo "Promotion PR: the head $HEAD_SHA is in the history of dev" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          allowed='^src/.+\.md$|^skills/.+\.md$|^README\.md$|^src/public/.+\.(png|jpe?g|gif|webp|avif)$|^src/\.vitepress/config\.js$'
+          rejected=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)' | grep -Ev "$allowed" || true)
+          if [ -n "$rejected" ]; then
+            {
+              echo "A pull request into main by a person may change only Markdown, images and the sidebar (src/.vitepress/config.js)."
+              echo "Send the other files to dev; they reach main through the Promotion PR:"
+              while IFS= read -r file; do echo "- $file"; done <<< "$rejected"
+            } | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "documentation pull request: every file is Markdown, an image or the sidebar" >> "$GITHUB_STEP_SUMMARY"

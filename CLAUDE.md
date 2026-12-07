@@ -19,17 +19,26 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
 
 - `yarn dev` — VitePress 開発サーバー起動
 - `yarn build` — VitePress ビルド（`.dist` に出力）
-- `yarn lint` — eslint / prettier / textlint / cspell を一括実行
-- `yarn release:major` / `yarn release:minor` / `yarn release:patch` — `npm version` でバージョンを更新し tag を作成する（tag push で `.github/workflows/static.yml` が GitHub Pages へデプロイする）
+- `yarn lint` — eslint / prettier / textlint / cspell を一括実行（書き換えあり）
+- `yarn lint:check` — `yarn lint` と同じ検査を、書き換えずに行う（CI が使う）
 - `yarn up` — `yarn upgrade-interactive --latest`
 
-このリポジトリに `yarn test` は存在しない（`.github/workflows/test.yml` は lint と build のみを実行する）。
+このリポジトリに `yarn test` は存在しない（`.github/workflows/test.yml` は build と `yarn lint:check` を実行する）。
+
+## 公開の流れ
+
+サイトは、`main` への push のたびに GitHub Pages へ公開される（`.github/workflows/pages.yml`）。バージョン・タグ・変更履歴は使わない。`main` に入る経路は2つだけ。
+
+- **昇格 PR**：依存・設定・テーマの変更は、`dev` に PR を送る（Renovate の PR は、承認と CI の後に自動でマージされる）。毎週月曜（`.github/workflows/promote.yml`、手動起動もできる）、`dev` が `main` より先なら、`dev` から `main` への PR が自動で作られる。承認2人と CI の後にマージすると公開される
+- **本文の PR**：Markdown、`src/public/` の画像（`svg` を除く）、`skills/` の Markdown、`README.md`、サイドバーの設定（`src/.vitepress/config.js`）だけを変える PR は、`main` に直接送れる。承認2人と CI の後にマージすると、すぐに公開される。範囲の外のファイルを含む PR は、`release-pr-verified` が失敗する（`.github/workflows/verify-release-pr.yml`）。その変更は `dev` に送る
+
+`main` が更新されると、`dev` に反映される（`.github/workflows/sync-dev.yml`）。本文の PR を `main` に送るときは、`dev` から切ったブランチではなく、`main` から切る。
 
 ### コマンド制約
 
-- **yarn のみ使用**: npm / pnpm / bun / deno によるコマンド実行は禁止（`yarn release:*` の内部で `npm version` を呼ぶのは規定の挙動）
+- **yarn のみ使用**: npm / pnpm / bun / deno によるコマンド実行は禁止
 - **コマンドの連続実行禁止**: `&&`、`;`、改行によるコマンド連結をしない。1回の Bash 呼び出しで1コマンドのみ実行する。連結されたコマンドは settings.json の permissions allow/deny でパターンマッチできず、毎回ユーザーの手動承認が必要になり効率が大幅に低下する
-- **main / dev ブランチでの作業・コミット禁止**: 作業開始前に `git branch --show-current` で現ブランチを確認し、`main` / `dev` にいる場合は `git switch -c <topic>` でトピックブランチを作ってから作業する。PR は `dev` 向けに送る（`.github/workflows/test.yml` 参照）
+- **main / dev ブランチでの作業・コミット禁止**: 作業開始前に `git branch --show-current` で現ブランチを確認し、`main` / `dev` にいる場合は `git switch -c <topic>` でトピックブランチを作ってから作業する。PR は、依存・設定・テーマの変更は `dev` 向け、本文だけの変更は `main` 向けに送る（「公開の流れ」参照）
 
 ## 依存関係の追加
 
@@ -52,6 +61,13 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
 | `.claude/skills/git/SKILL.md`      | コミット作成ルール |
 | `.claude/skills/grill-me/SKILL.md` | 計画・設計の壁打ち |
 | `.claude/skills/pr/SKILL.md`       | PR 作成・push      |
+
+## ドキュメント原則
+
+情報は置き場で役割が決まる。**設定ファイル（`config.js` 等）には How、コミットログには Why、コードコメントには Why not**（Why が必要なときは Why も書く）。
+
+- **計画相対概念の禁止**: 実装計画に由来する相対概念（Phase/Step 番号、「本 PR」「今回」「旧実装」「導入予定」）をガイドライン本文・コメントに書かない。現在の挙動と意図的な不在（Why not）として自己完結に書く。外部参照は issue / PR 番号のみ可
+- **ガイドライン本文と実装の矛盾**: 参照先の lint 設定（`eslint.config.js` 等）が正としてガイドライン本文を直す
 
 ## セキュリティ
 
