@@ -3,6 +3,8 @@ name: pr
 description: プルリクエストの作成とプッシュ（プリフライトチェック、base 追従、コンフリクト検知含む）
 ---
 
+本文だけの変更（Markdown、`src/public/`の画像、`skills/`の Markdown、`README.md`、`src/.vitepress/config.js`のサイドバー）は、`main`から切ったブランチで、base を`main`にして PR を送る。マージすると、すぐ公開される（CLAUDE.md の「公開の流れ」）。以下の`dev`は、その場合は`main`に読み替える。それ以外の変更は、`dev`から切って`dev`に送る。
+
 1. `dev`ではないトピックブランチにいることを確認する。
 2. **base 追従（コンフリクト予防）**: `git fetch origin dev`を実行し、`git log HEAD..origin/dev --oneline`で base が進んでいないか確認する。進んでいれば push 前に`git rebase origin/dev`する。ドキュメント系のコンフリクトは機械的に解決せず、base 側で追加された内容を方針（sidebar 構成・見出し構造）に沿って取り込むこと。
 3. **プリフライトチェック（必須 — 省略不可）:**
