@@ -4,23 +4,43 @@
 	"extends": [
 		"config:recommended",
 		"docker:pinDigests",
-		"helpers:pinGitHubActionDigests",
+		"helpers:pinGitHubActionDigestsToSemver",
 		":pinDevDependencies",
 		":semanticCommitTypeAll(chore)"
 	],
-	"platformAutomerge": false,
-	"lockFileMaintenance": {
-		"enabled": true,
-		"automerge": true
-	},
-	"minimumReleaseAge": "7 days",
+	"baseBranchPatterns": ["dev"],
+	"timezone": "Asia/Tokyo",
+	"rangeStrategy": "pin",
+	"minimumReleaseAge": "3 days",
 	"internalChecksFilter": "strict",
+	"prConcurrentLimit": 0,
+	"prHourlyLimit": 0,
+	"platformAutomerge": true,
 	"osvVulnerabilityAlerts": true,
 	"vulnerabilityAlerts": {
-		"minimumReleaseAge": null
+		"enabled": true,
+		"minimumReleaseAge": null,
+		"labels": ["security"]
 	},
-	"autoApprove": true,
 	"labels": ["Dependencies", "Renovate"],
+	"lockFileMaintenance": {
+		"enabled": true,
+		"automerge": true,
+		"schedule": ["* 0-4 * * *"]
+	},
+	"customManagers": [
+		{
+			"description": "Node 25 and later do not ship Corepack, so the workflows install it from npm at a pinned version. Reading that version as an update of the npm package lets Renovate raise the pin like any other dependency",
+			"customType": "regex",
+			"managerFilePatterns": ["/^\\.github/workflows/[^/]+\\.yml$/"],
+			"matchStrings": [
+				"npm install (?:-g|--global) corepack@(?<currentValue>\\d+\\.\\d+\\.\\d+)"
+			],
+			"depNameTemplate": "corepack",
+			"datasourceTemplate": "npm",
+			"versioningTemplate": "npm"
+		}
+	],
 	"packageRules": [
 		{
 			"matchDepTypes": ["optionalDependencies"],
@@ -35,10 +55,55 @@
 			"addLabels": ["Dependencies: Production"]
 		},
 		{
-			"description": "Automerge non-major updates",
-			"matchUpdateTypes": ["minor", "patch", "pin", "digest"],
-			"matchCurrentVersion": "!/^0/",
+			"description": "Rule 1: every update automerges once the required CI passes, 0.x, majors and replacements included",
+			"matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "replacement"],
 			"automerge": true
+		},
+		{
+			"description": "Rule 11: pinGitHubActionDigestsToSemver raises each release as a version update; the digest update of the same commit carries no release date and never passes minimumReleaseAge",
+			"matchManagers": ["github-actions"],
+			"matchUpdateTypes": ["digest"],
+			"enabled": false
+		},
+		{
+			"description": "Rule 4: lock file maintenance has no release dates to wait on (the package manager's age gate holds new versions back) and is never held back by other PRs",
+			"matchUpdateTypes": ["lockFileMaintenance"],
+			"minimumReleaseAge": null,
+			"prConcurrentLimit": 0,
+			"prHourlyLimit": 0
+		},
+		{
+			"description": "Rule 8: a peer range keeps its lower bound",
+			"matchDepTypes": ["peerDependencies"],
+			"rangeStrategy": "widen"
+		},
+		{
+			"description": "engines states the Node.js versions a published package supports; it is raised by hand, not by Renovate (the same as a peer range, rule 8)",
+			"matchDepTypes": ["engines"],
+			"enabled": false
+		},
+		{
+			"description": "resolutions keep their ranges",
+			"matchDepTypes": ["resolutions"],
+			"rangeStrategy": "auto"
+		},
+		{
+			"description": "vitepress-plugin-mermaid takes mermaid as a peer dependency, so the two change together",
+			"groupName": "mermaid",
+			"matchPackageNames": ["mermaid", "vitepress-plugin-mermaid"]
+		},
+		{
+			"description": "Rule 57: the release automation changes how this repository publishes; a person reviews every update",
+			"matchPackageNames": ["@d-zero/release-automation"],
+			"automerge": false,
+			"addLabels": ["manual-review"]
+		},
+		{
+			"description": "Rule 57: the CI builds the pages but does not render them, so a green CI does not show that a major update of the diagrams (mermaid), the site generator (vitepress) or the plugin keeps the pages working",
+			"matchPackageNames": ["mermaid", "vitepress-plugin-mermaid", "vitepress"],
+			"matchUpdateTypes": ["major"],
+			"automerge": false,
+			"addLabels": ["manual-review"]
 		}
 	]
 }
