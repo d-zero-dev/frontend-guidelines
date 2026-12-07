@@ -940,7 +940,7 @@ __metadata:
     "@d-zero/cspell-config": "npm:5.1.4"
     "@d-zero/eslint-config": "npm:5.1.3"
     "@d-zero/lint-staged-config": "npm:5.1.4"
-    "@d-zero/prettier-config": "npm:5.1.1"
+    "@d-zero/prettier-config": "npm:5.1.4"
     "@d-zero/release-automation": "npm:0.1.4"
     "@d-zero/textlint-config": "npm:5.1.2"
     "@d-zero/tsconfig": "npm:2.0.1"
@@ -962,16 +962,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/prettier-config@npm:5.1.1":
-  version: 5.1.1
-  resolution: "@d-zero/prettier-config@npm:5.1.1"
+"@d-zero/prettier-config@npm:5.1.4":
+  version: 5.1.4
+  resolution: "@d-zero/prettier-config@npm:5.1.4"
   dependencies:
-    "@prettier/plugin-pug": "npm:>=3.0.0"
-    prettier: "npm:3.9.10"
+    "@prettier/plugin-pug": "npm:3.6.0"
+    prettier: "npm:3.10.1"
   dependenciesMeta:
     "@prettier/plugin-pug":
       optional: true
-  checksum: 10c0/fe635ab0e00c98b4ba408cd0de384d76860be76018097efebf00105e327a740668a7a9e8c5a78c4d4ef6e9c83eafb8bc8ee4f2b53c2072ff137ddab43fe3e830
+  checksum: 10c0/9cae7adec4f3a4ff7a6582d1289b87ea768fff8d7031c8a4c42cd2f99916f3d5d6474b3bf62e1e1f72190a65dfc500a9af038ec655a18433a0bd710db6553b10
   languageName: node
   linkType: hard
 
@@ -1604,14 +1604,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@prettier/plugin-pug@npm:>=3.0.0":
-  version: 3.4.2
-  resolution: "@prettier/plugin-pug@npm:3.4.2"
+"@prettier/plugin-pug@npm:3.6.0":
+  version: 3.6.0
+  resolution: "@prettier/plugin-pug@npm:3.6.0"
   dependencies:
     pug-lexer: "npm:^5.0.1"
   peerDependencies:
     prettier: ^3.0.0
-  checksum: 10c0/4c1e75cf2994714db88661916c2d2cbc4083e5d8ac63004cbd787676c92dc876765be0b74af6e014f30a880e057869fd105ddeb55f6b76b4c2b5cf53a34dea97
+  checksum: 10c0/4799deb735e85e2c8b3fc19fed3458765863cc963d25407de5cd257231448190460db6ef024dc3ab833330282b5bbdfa0557523c04c734564bcc47903134dfac
   languageName: node
   linkType: hard
 
@@ -6852,12 +6852,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.9.10":
-  version: 3.9.10
-  resolution: "prettier@npm:3.9.10"
+"prettier@npm:3.10.1":
+  version: 3.10.1
+  resolution: "prettier@npm:3.10.1"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/0b3531593aa6fb36ac6baf629cb058bda472c59a6938774f931fe55283a07c62e6f56e621b043a82d8a3e21fc284c08c34f9e539fc70072635f79b7bae1a1067
+  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
   languageName: node
   linkType: hard
 
