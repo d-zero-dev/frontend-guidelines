@@ -1,0 +1,74 @@
+name: Sync dev
+
+# Rule 25 for a repository that publishes on every merge into main: bring main back to dev, so that
+# dev holds the documentation pull requests and the merge of the Promotion PR. main is merged into the
+# head of dev, the Minimum CI runs on the result through a sync/<sha> branch, and dev moves to it
+# without force. When dev moved meanwhile, it tries again from the new head, three times in all.
+# The Publish App may move dev (it is on the bypass list of the Ruleset of dev); nobody else is.
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: sync-dev
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment: release
+    steps:
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app
+        with:
+          client-id: ${{ vars.PUBLISH_APP_CLIENT_ID }}
+          private-key: ${{ secrets.PUBLISH_APP_PRIVATE_KEY }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          token: ${{ steps.app.outputs.token }}
+      - env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          PUBLISH_APP_SLUG: ${{ vars.PUBLISH_APP_SLUG }}
+        run: |
+          set -euo pipefail
+          git fetch origin dev
+          if git merge-base --is-ancestor "$GITHUB_SHA" origin/dev; then
+            echo "dev already holds $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          open='%5B'
+          close='%5D'
+          bot_id=$(gh api "/users/${PUBLISH_APP_SLUG}${open}bot${close}" --jq .id)
+          git config user.name "${PUBLISH_APP_SLUG}[bot]"
+          git config user.email "${bot_id}+${PUBLISH_APP_SLUG}[bot]@users.noreply.github.com"
+          branch="sync/${GITHUB_SHA:0:12}"
+          for attempt in 1 2 3; do
+            git fetch origin dev
+            git checkout --force --detach origin/dev
+            git merge --no-ff --no-edit "$GITHUB_SHA"
+            merged=$(git rev-parse HEAD)
+            git push --force origin "HEAD:refs/heads/$branch"
+            deadline=$((SECONDS + 3600))
+            result=""
+            while [ "$SECONDS" -lt "$deadline" ]; do
+              result=$(gh api "repos/$GITHUB_REPOSITORY/commits/$merged/check-runs?check_name=ci-ok" --jq '.check_runs[0] | select(.status == "completed") | .conclusion' || true)
+              [ -n "$result" ] && break
+              sleep 30
+            done
+            if [ "$result" != success ]; then
+              echo "ci-ok on $merged: ${result:-did not finish within an hour}" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            if gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/dev" -f sha="$merged" -F force=false > /dev/null; then
+              echo "dev moved to $merged" >> "$GITHUB_STEP_SUMMARY"
+              break
+            fi
+            echo "dev moved meanwhile (attempt $attempt)" >> "$GITHUB_STEP_SUMMARY"
+            [ "$attempt" = 3 ] && exit 1
+            sleep 5
+          done
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$branch" > /dev/null
