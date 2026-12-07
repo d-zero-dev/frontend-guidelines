@@ -944,7 +944,7 @@ __metadata:
   dependencies:
     "@d-zero/cspell-config": "npm:5.1.1"
     "@d-zero/eslint-config": "npm:5.1.3"
-    "@d-zero/lint-staged-config": "npm:5.1.1"
+    "@d-zero/lint-staged-config": "npm:5.1.4"
     "@d-zero/prettier-config": "npm:5.1.1"
     "@d-zero/release-automation": "npm:0.1.4"
     "@d-zero/textlint-config": "npm:5.1.2"
@@ -958,12 +958,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@d-zero/lint-staged-config@npm:5.1.1":
-  version: 5.1.1
-  resolution: "@d-zero/lint-staged-config@npm:5.1.1"
+"@d-zero/lint-staged-config@npm:5.1.4":
+  version: 5.1.4
+  resolution: "@d-zero/lint-staged-config@npm:5.1.4"
   dependencies:
-    lint-staged: "npm:17.6.0"
-  checksum: 10c0/b9b1d742feac0b0f87afa44c2c6e326b0f1f5e018e70ad3ac110abf346ecbc1d3e879a87de88d97a89de23bcb1478726caf4790a637f798668c41592b607b209
+    lint-staged: "npm:17.6.3"
+  checksum: 10c0/55a39886cffcd2cecb682cd5efd15abb82ee0a546e85379d5769d22556e3f75a0d5960e0a1273152231fd932bc2a5ed5fb2ac189059136c4c0b0a98a51e4c74b
   languageName: node
   linkType: hard
 
@@ -5823,20 +5823,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:17.6.0":
-  version: 17.6.0
-  resolution: "lint-staged@npm:17.6.0"
+"lint-staged@npm:17.6.3":
+  version: 17.6.3
+  resolution: "lint-staged@npm:17.6.3"
   dependencies:
     picomatch: "npm:^4.0.7"
-    string-argv: "npm:^0.3.2"
-    tinyexec: "npm:^1.3.1"
+    string-argv: "npm:^0.4.0"
+    tinyexec: "npm:^1.4.0"
     yaml: "npm:^2.9.1"
   dependenciesMeta:
     yaml:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10c0/016905cebb46de70ff8de63db8527592d595709b31982f274677f252ac2037f2e446c92e0662ef6ba6a0dbf42e36324ae30df4d8b4cbc5032d219343cc306512
+  checksum: 10c0/0e80bedea1aa080fbf57eaf82541201a1f181467fccf047f12b7245c082ac47bcc565adac9839f4fb3b0f19e0313b3b635b9cebbf83bd0ad74d7d58910ac020b
   languageName: node
   linkType: hard
 
@@ -7542,10 +7542,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"string-argv@npm:^0.3.2":
-  version: 0.3.2
-  resolution: "string-argv@npm:0.3.2"
-  checksum: 10c0/75c02a83759ad1722e040b86823909d9a2fc75d15dd71ec4b537c3560746e33b5f5a07f7332d1e3f88319909f82190843aa2f0a0d8c8d591ec08e93d5b8dec82
+"string-argv@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "string-argv@npm:0.4.0"
+  checksum: 10c0/73bd6f146bb2054e020f00863c37c53ac2c0f575910d69114f9ba15cc18f7d46912e0fa5bd08a178a7f624fdfdcb7c62b46af0b65df579efece9085307aaed19
   languageName: node
   linkType: hard
 
@@ -8026,10 +8026,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.3.1":
-  version: 1.3.1
-  resolution: "tinyexec@npm:1.3.1"
-  checksum: 10c0/c590369cb3fa73cc18a3998caec8a00f9712d91309c881be3ac52b160fb2f80c7b1fbf3591858ab6abab47ad55385b0c86ec19982e32441a01f55298dab9ccd2
+"tinyexec@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "tinyexec@npm:1.4.0"
+  checksum: 10c0/88cd36d713eb426336968c2cb768af083fb2ef803c1b4cefefd2817ffbf93cf0e786cf6ac26519fbd52c08ef47cd696d71da6fe9e35db461e85b2647b83791e1
   languageName: node
   linkType: hard
 
