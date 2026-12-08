@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
-      - run: npm install --global corepack@0.36.0
+      - run: npm install --global corepack@0.37.0
       - run: corepack enable
       - run: yarn install --immutable
       - run: yarn release-automation nightly-dispatch ${{ inputs.force && '--force' || '' }}
@@ -49,7 +49,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
-      - run: npm install --global corepack@0.36.0
+      - run: npm install --global corepack@0.37.0
       - run: corepack enable
       - run: yarn install --immutable
       - run: yarn release-automation nightly-report
@@ -68,7 +68,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
-      - run: npm install --global corepack@0.36.0
+      - run: npm install --global corepack@0.37.0
       - run: corepack enable
       - run: yarn install --immutable
       - id: lines
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
-      - run: npm install --global corepack@0.36.0
+      - run: npm install --global corepack@0.37.0
       - run: corepack enable
       - run: yarn install --immutable
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
