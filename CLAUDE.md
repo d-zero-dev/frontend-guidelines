@@ -50,17 +50,19 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
     - peer dependency で結ばれた別ベンダーのパッケージ（`hono` + `zod` + `@hono/zod-validator`）
     - `resolutions` で固定しているパッケージとその利用側
     - 自前の `@d-zero/*` パッケージ群
-  - 判断基準は「**片方だけバージョンが上がった状態でビルドと型チェックが通るか**」。通らないなら同じ `groupName` にまとめる
+  - グループ化の基準は「**片方だけバージョンが上がった状態でビルドと型チェックが通るか**」。通らないなら同じ `groupName` にまとめる
 - グループ化を怠ると、Renovate が個別に PR を作り、片方だけマージされた中間状態で CI が赤になる。結果として**両方の PR がマージできなくなる**
 - グルーピングの現状は `git branch -r --list 'origin/renovate/*'` で確認できる。`*-monorepo` サフィックスのブランチは `group:monorepos` による自動グループ
 
 ## スキル
 
-| スキル                             | 用途               |
-| ---------------------------------- | ------------------ |
-| `.claude/skills/git/SKILL.md`      | コミット作成ルール |
-| `.claude/skills/grill-me/SKILL.md` | 計画・設計の壁打ち |
-| `.claude/skills/pr/SKILL.md`       | PR 作成・push      |
+| スキル                                   | 用途                                                           |
+| ---------------------------------------- | -------------------------------------------------------------- |
+| `.claude/skills/git/SKILL.md`            | コミット作成ルール                                             |
+| `.claude/skills/grill-me/SKILL.md`       | 計画・設計の壁打ち                                             |
+| `.claude/skills/pr/SKILL.md`             | PR 作成・push                                                  |
+| `.claude/skills/merged/SKILL.md`         | マージ後の手順（マージを待つ、完了コメント、issue への報告）   |
+| `.claude/skills/rule-authoring/SKILL.md` | ルール（ガイドライン本文・配布スキル）の追加・変更の分類と執筆 |
 
 ## ドキュメント原則
 
