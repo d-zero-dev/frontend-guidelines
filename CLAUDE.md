@@ -56,11 +56,13 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
 
 ## スキル
 
-| スキル                             | 用途               |
-| ---------------------------------- | ------------------ |
-| `.claude/skills/git/SKILL.md`      | コミット作成ルール |
-| `.claude/skills/grill-me/SKILL.md` | 計画・設計の壁打ち |
-| `.claude/skills/pr/SKILL.md`       | PR 作成・push      |
+| スキル                                   | 用途                                                           |
+| ---------------------------------------- | -------------------------------------------------------------- |
+| `.claude/skills/git/SKILL.md`            | コミット作成ルール                                             |
+| `.claude/skills/grill-me/SKILL.md`       | 計画・設計の壁打ち                                             |
+| `.claude/skills/pr/SKILL.md`             | PR 作成・push                                                  |
+| `.claude/skills/merged/SKILL.md`         | マージ後の手順（マージを待つ、完了コメント、issue への報告）   |
+| `.claude/skills/rule-authoring/SKILL.md` | ルール（ガイドライン本文・配布スキル）の追加・変更の分類と執筆 |
 
 ## ドキュメント原則
 
