@@ -5,15 +5,15 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@algolia/abtesting@npm:1.33.0":
-  version: 1.33.0
-  resolution: "@algolia/abtesting@npm:1.33.0"
+"@algolia/abtesting@npm:1.34.0":
+  version: 1.34.0
+  resolution: "@algolia/abtesting@npm:1.34.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/b2ea4cce48652dcd6540140da2bb3f302cd3fabfb6f34ba9e798f38213797de0936c44da2bc9a73d6c2f25a148f0500f62b4e1d427c78c4f4471664820506ed8
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/1cf1c784bcba4d9b0e05f0c4f30ff10ed20a6cc94335bcaf8b34b9f872f2d05430d44f433d5cb35cab50d569a540080b77e6cabbf24d32f3aaaa5a65073e493a
   languageName: node
   linkType: hard
 
@@ -60,145 +60,145 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@algolia/client-abtesting@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-abtesting@npm:5.67.0"
+"@algolia/client-abtesting@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-abtesting@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/67429c6450f244fdfbf2bb728aeb0ad789012ae5c6423aba14dac64465469506d7bd1c06ead5836fdb4db499c2310907d8a216fff3ed9a7e8a36730f578c3998
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/d6c6cadf74f084ef97c8021a88ce7d312f7eb951fff7731cffd8fde675b21721c337676b030e5de0694922eb9e5ba4a921b947b7ae11fd2ea49251d5d4ed93f3
   languageName: node
   linkType: hard
 
-"@algolia/client-analytics@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-analytics@npm:5.67.0"
+"@algolia/client-analytics@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-analytics@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/01ac18c1bb08709bc27115a431e3062efd7965e8b98f01f00d5696e4001436e0b628630639d74129decc6aa3ed75ce49f89981b0bde2846218f8557d95fd64a4
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/80e1bb4e0405bff290d702e381b04cc199561053eb6e440a1b5b69e6d678a5924a7f4052b274e20759b8b743b1a214d856d6cf6c001a50c3f4bcfcc30bf1aeb7
   languageName: node
   linkType: hard
 
-"@algolia/client-common@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-common@npm:5.67.0"
-  checksum: 10c0/87ddbd70a9d4017ea3261cf573e820ea75bbc7793d9a5b2e776cc9400de5c171dbd3335340ffe58fb3fc85274317a0b8a848d321f2543e9d49dbff7c1cf73f85
+"@algolia/client-common@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-common@npm:5.68.0"
+  checksum: 10c0/85193d3626bd717a2baf685d365b8c90fd0b6d222da36f7da5f5c4f946a5d76af0a18a4c1760a94346be7e3107411b8923313a2e771c38f2afe75be169ae3c70
   languageName: node
   linkType: hard
 
-"@algolia/client-insights@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-insights@npm:5.67.0"
+"@algolia/client-insights@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-insights@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/f3c3cbd349a5939152b61efc88e345e525071bcfc8cee0d48ab3b8a84e8e298a35e1ffc8274c00b7e2d5c977f537b2ca6a18f4cea131f950e7ece0bec7c7417c
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/84b30d6af61d51c593d46b66193d617f7da1ce48e562bd00a6f97fec277e1495e5d92bcfaaad4ffacf3c96ea35f40c94ceb9649f91eaccae6f0da9e6806c6f08
   languageName: node
   linkType: hard
 
-"@algolia/client-personalization@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-personalization@npm:5.67.0"
+"@algolia/client-personalization@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-personalization@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/774ca97cb7c105f136a17a45f3eaecfea611c6db2aead77999296a9668e78043e5f7567e7c218f52778848e4432319818c6e88e82a60bce3ac7405b39392c2e8
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/cf2bc73b20e43ccb41cd50179f442bc83184fd28785422bed68f19184046748e5b29f3cba65f70ce9dc093982101a4effe0f46a8fc263cd3a91c667d6584bfe7
   languageName: node
   linkType: hard
 
-"@algolia/client-query-suggestions@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-query-suggestions@npm:5.67.0"
+"@algolia/client-query-suggestions@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-query-suggestions@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/11e079c62aa6fc58568bd43600d27d9b0c52a904e25d1f6cad8f9684e8b34cfd2b3e59a73662fc22512475272cdfec9eb3f7c4d91914f588dbee57c1fad3c9b2
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/0acf5dc692226f58fafe082e21e703f63abfbbdb571f1666771ba8b756700423986793ae7aa2293172b4b48ef9ea4707b84d6c7101fb1dd405a29debb0e2ba7e
   languageName: node
   linkType: hard
 
-"@algolia/client-search@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/client-search@npm:5.67.0"
+"@algolia/client-search@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/client-search@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/7b40f190b7b560bb9db9fdb2fd0b3fb08cd85031b0d7ec554531d36dafa91fe38d70b9c4ead96f85153f1b6b51cdb2d6b9c0a12ab1822bef3284883cd386c938
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/b26ad7f664a1a12de3acd55745e799f3306a2ef1f0744ed24553680b54f768ac3723e240bd16d168e43b8d72a11e4aded4a6aee49f9ea4cd60f7788180a519b5
   languageName: node
   linkType: hard
 
-"@algolia/ingestion@npm:1.67.0":
-  version: 1.67.0
-  resolution: "@algolia/ingestion@npm:1.67.0"
+"@algolia/ingestion@npm:1.68.0":
+  version: 1.68.0
+  resolution: "@algolia/ingestion@npm:1.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/4f0f68141f63d80d924c61dc835c805aedb78a27c86c964dd434102c8e34853cb674fa92399b10260d8d8816552ca7cf186649929792b65ceb73c05313b762aa
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/0349af4ca8e6cce134609069a6e283d52adbca213ab28f6508929f401a2e519728181878badf6f3428873d8dfed289af676e757f452270aef17144b794a5d2e4
   languageName: node
   linkType: hard
 
-"@algolia/monitoring@npm:1.67.0":
-  version: 1.67.0
-  resolution: "@algolia/monitoring@npm:1.67.0"
+"@algolia/monitoring@npm:1.68.0":
+  version: 1.68.0
+  resolution: "@algolia/monitoring@npm:1.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/df15e3607eb43feb4f711745b020c8a24dc5e93c7120f9e5833458b78e4acad3678ced2896e7c342677e3218eaad646b046030a824adbcdd5d015ab1ed4dd698
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/bd0e1bb5b243076de7b711cb9475c0b96ec2c3ce2ff7ef2d35e72e7d9e7479f55cbcc527ac380972ab5dab3637f0e354b0e9b1fc6e92b25116161eff5d19c3bc
   languageName: node
   linkType: hard
 
-"@algolia/recommend@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/recommend@npm:5.67.0"
+"@algolia/recommend@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/recommend@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/f4d444c1a01ac7dac6fa5b5a89d3d302383072acaa6cb00a8e01bd27a95039b008bf95031e707c90a2ecbc68b4dc16c830d562eff49460b13f44a477948422ea
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/1e2262c9dd8cf2e4ef593c6e29166f3e7f2a7622986f42fe9db3a076044a9dfd97c351e21b817f1eccaf2540133260421281b101592eb3d45e783d87b2d84c9e
   languageName: node
   linkType: hard
 
-"@algolia/requester-browser-xhr@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/requester-browser-xhr@npm:5.67.0"
+"@algolia/requester-browser-xhr@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/requester-browser-xhr@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-  checksum: 10c0/b8d14f7b28f17cc7e9eedc84cbf470ba20eb8d6a7aee2ec4334c3e7e433a3151509c3edcd8f315d8f403ba093531322a6f613a58e40191ad69087551e1b8a94b
+    "@algolia/client-common": "npm:5.68.0"
+  checksum: 10c0/cede3b07ecf73486f0132922b54a9cbbaafc319dfc1bec125ba54eb11c19789fe1eb299cd50ed7da473398886a83ae6bf512a4d784fd7b70787d1142a72b9932
   languageName: node
   linkType: hard
 
-"@algolia/requester-fetch@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/requester-fetch@npm:5.67.0"
+"@algolia/requester-fetch@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/requester-fetch@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-  checksum: 10c0/40f6d8fce0916c9265c704e37da55d9ca7608ea12c517c9c54d5f357bc65703d1da604a69c13ce839e1a000af0622dd743abff4070fb2f83809ebb5ea92e9400
+    "@algolia/client-common": "npm:5.68.0"
+  checksum: 10c0/c2fa2dbb740bf28409b56a859b5f714e6f6c0883f4d3cc41f35508720f1759bb1dc7beb4b10627e8572fbb7c2319067fd9fbb9e4e1134b42404d0bf9e5e5d1f2
   languageName: node
   linkType: hard
 
-"@algolia/requester-node-http@npm:5.67.0":
-  version: 5.67.0
-  resolution: "@algolia/requester-node-http@npm:5.67.0"
+"@algolia/requester-node-http@npm:5.68.0":
+  version: 5.68.0
+  resolution: "@algolia/requester-node-http@npm:5.68.0"
   dependencies:
-    "@algolia/client-common": "npm:5.67.0"
-  checksum: 10c0/23bf19a68b32e72d7cad41b8034d23ab5012c01d024817b86da5564b6df22b9a1e2c7650371a345b4746910cb4c5ff20978766880e44363de4e879f1ea1fa35e
+    "@algolia/client-common": "npm:5.68.0"
+  checksum: 10c0/e4fa65bdbb2791cc4fddc5721605e2060160c7c3c95b08e68fc54e30574aef39729b4e3fe2bf49ebfaa3c3dc3ec888a797ac5b62891e8124a2fd7da1476388e1
   languageName: node
   linkType: hard
 
@@ -212,38 +212,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-string-parser@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/helper-string-parser@npm:7.29.17"
-  checksum: 10c0/f1e865b92067d4300844786a7985753c698bb3467e014d5036fadf6ddd0fcfd934042e74fa3693a0ca4de297d365cf430d10faaff097598e329bbe8790d2e478
+"@babel/helper-string-parser@npm:^7.29.20":
+  version: 7.29.20
+  resolution: "@babel/helper-string-parser@npm:7.29.20"
+  checksum: 10c0/c35e384caba5c3f50ce6a526a722af75ad66ff7c5aec6b7326040d047034eb5dc8908469777d1e7f833589990d8b6a5ffcec7305168cf76e4c3e653b006ced05
   languageName: node
   linkType: hard
 
-"@babel/helper-validator-identifier@npm:^7.28.5, @babel/helper-validator-identifier@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/helper-validator-identifier@npm:7.29.17"
-  checksum: 10c0/548eca4c37e15c70f116702dbf15a2d9fdceacc16b9a547f4ed61387d357c5843943eb08197ccc2b0bcefbe47c7f13dedc20676d36c1022b120c8d47d67bf89e
+"@babel/helper-validator-identifier@npm:^7.28.5, @babel/helper-validator-identifier@npm:^7.29.20":
+  version: 7.29.20
+  resolution: "@babel/helper-validator-identifier@npm:7.29.20"
+  checksum: 10c0/b549a82063188c5de9bc04b3700eb61ba013c05adc5af981eb4cb2a7fb6947432c3cb581edd5abfd869fa92c22e7466d90d7088b2e241a7731533aa6e938ac45
   languageName: node
   linkType: hard
 
 "@babel/parser@npm:^7.29.12":
-  version: 7.29.19
-  resolution: "@babel/parser@npm:7.29.19"
+  version: 7.29.20
+  resolution: "@babel/parser@npm:7.29.20"
   dependencies:
-    "@babel/types": "npm:^7.29.18"
+    "@babel/types": "npm:^7.29.20"
   bin:
     parser: bin/babel-parser.js
-  checksum: 10c0/2fe8e1027fa3b16afa9eb5d505b7968b91af150c6cb820ecf2dac4f8d68ea8574b815e0df172ef90b416667f3aed8ad8338cbe045d1db0422bcd58ae27b7713c
+  checksum: 10c0/b5674dab62d492f9abc8dc39d077f51178642f6f90cbdbbec6069a99759d1f75936f5a6c5372bbf23a9dec6e84e3372a9e307c2233965d51ee0a5ed195e32131
   languageName: node
   linkType: hard
 
-"@babel/types@npm:^7.29.18":
-  version: 7.29.18
-  resolution: "@babel/types@npm:7.29.18"
+"@babel/types@npm:^7.29.20":
+  version: 7.29.20
+  resolution: "@babel/types@npm:7.29.20"
   dependencies:
-    "@babel/helper-string-parser": "npm:^7.29.17"
-    "@babel/helper-validator-identifier": "npm:^7.29.17"
-  checksum: 10c0/4511d53b4533a22f1f31fb936f92009037b8b9449e0e7437d7970c3c18a4402f3e9be5af0625dc128d2e832f386eb624593edeb89813fdc1f4df7bf535f10656
+    "@babel/helper-string-parser": "npm:^7.29.20"
+    "@babel/helper-validator-identifier": "npm:^7.29.20"
+  checksum: 10c0/0e2e7dd592ebbaba52b3acb1f25888d073bf956326dee4bf33ee82db663646f3e6a87e0e5ccb4a4d886d8fcc37f8e6299e68edac7dc63d69daa0e4e9b489139f
   languageName: node
   linkType: hard
 
@@ -446,424 +446,424 @@ __metadata:
   linkType: hard
 
 "@cspell/dict-ada@npm:^4.1.1":
-  version: 4.1.1
-  resolution: "@cspell/dict-ada@npm:4.1.1"
-  checksum: 10c0/4943399b5dd7dbed220b92ddcc6d3c55d0b00f141b52a39f35b9235e8f8cad8c0e63cab6af3f8f9e6ea669e672799215e50320059cae972fcd34174f4cbf38c7
+  version: 4.1.2
+  resolution: "@cspell/dict-ada@npm:4.1.2"
+  checksum: 10c0/29a1b02d6187e08ddf2e8fe237e2c0916e4b5523d698f654ddc654bc598e3e0b5424e55440987446499c5d67993a835b127eadbe12835d520901fa64de3c17a9
   languageName: node
   linkType: hard
 
 "@cspell/dict-al@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@cspell/dict-al@npm:1.1.1"
-  checksum: 10c0/a6bd4d57a3027f91a44bd37f29f449beb684032cc88ba742a7b1576a3fac3f9d93c57b0a3b45eea732efb50c322ce2b8de386e1b15f605372ed312d4db6bc292
+  version: 1.1.2
+  resolution: "@cspell/dict-al@npm:1.1.2"
+  checksum: 10c0/c9d8606e7592a97bb6d6fec57749335d29a9384366b5668ad88879131af1e2d5676c95d771ec8204a9bf361d759aadbbe2d2ee6540442f49865e71121152bf51
   languageName: node
   linkType: hard
 
 "@cspell/dict-aws@npm:^4.0.17":
-  version: 4.0.17
-  resolution: "@cspell/dict-aws@npm:4.0.17"
-  checksum: 10c0/d421a78aee8cc3db78a0bdffad2ceda9ca8e476498398809f2975bae9f03233df1112e713f2d699239600a9019d5e8f11ca60dfcb49fdce56815d5e794285c7b
+  version: 4.0.18
+  resolution: "@cspell/dict-aws@npm:4.0.18"
+  checksum: 10c0/b96ddfb4eeefd319df49185610f0829d1695c76caafb8eb8c63a48187a8a2bd6b6f11e3f1453cd0ae25360a9632b44909edf4b8e6fb1069ddb10f21c4d7b22b4
   languageName: node
   linkType: hard
 
 "@cspell/dict-bash@npm:^4.2.3":
-  version: 4.2.3
-  resolution: "@cspell/dict-bash@npm:4.2.3"
+  version: 4.2.4
+  resolution: "@cspell/dict-bash@npm:4.2.4"
   dependencies:
-    "@cspell/dict-shell": "npm:1.2.0"
-  checksum: 10c0/b8402dbe76da463c66124140d8ff1e017775402f489cac11d59b2fcd6be8d03b0588ba571c7ff7b851ce88a9bc83a0f098d14454a208a5135aed062b24c0b5bf
+    "@cspell/dict-shell": "npm:1.2.1"
+  checksum: 10c0/2d64204201bd62d796b7ee0fe8458fb6531b442f9179804b613e8cd7a45ff7042da1a777458e894245edb588a6032f43a0403ca3900522f107ed40abb327df84
   languageName: node
   linkType: hard
 
 "@cspell/dict-companies@npm:^3.2.14":
-  version: 3.2.14
-  resolution: "@cspell/dict-companies@npm:3.2.14"
-  checksum: 10c0/9be5f973629e2cff3d74152078b288e6e25d335d7f6d05d3a62f68fed024cbc3599121013417e562be388109b450bd69ea3d70977e183b79a5d1cdcba6e5013e
+  version: 3.2.15
+  resolution: "@cspell/dict-companies@npm:3.2.15"
+  checksum: 10c0/d2837b4a06808ba19100af65d8303a0460c73520ee663482cbc8657db25449e8d5b42a6686f35632ad5f4360adfda623af5db9901f4b93acfa0c141e56ecc418
   languageName: node
   linkType: hard
 
 "@cspell/dict-cpp@npm:^7.2.1":
-  version: 7.2.1
-  resolution: "@cspell/dict-cpp@npm:7.2.1"
-  checksum: 10c0/022f331318b058a72660e9911e0e1ea4d68d495e5e4edfc447d3b2a5a1315b76b24ce307f0bc88aa5ae6157871572a1291158193c1827a5c6e94253b313ab87b
+  version: 7.2.3
+  resolution: "@cspell/dict-cpp@npm:7.2.3"
+  checksum: 10c0/1d34899dc7e81cb3410df7b76fcaa441f7cc56271e6deffa4cae0bc7207243bff351797a57d6a967f0b42a70e405d48b16baace98db5125599ca5f95f4836e49
   languageName: node
   linkType: hard
 
 "@cspell/dict-cryptocurrencies@npm:^5.0.5":
-  version: 5.0.5
-  resolution: "@cspell/dict-cryptocurrencies@npm:5.0.5"
-  checksum: 10c0/d28c05f26d500bf05d08d725b43b5c1d740177b31ebdfcd03ae9929988b7878c3a6c94b99d8e355a5b20201f8af4b71713fb7f417548b69d621129ad6863be51
+  version: 5.0.6
+  resolution: "@cspell/dict-cryptocurrencies@npm:5.0.6"
+  checksum: 10c0/fccf6c60bba8dac9d7055d5f6ae60a6e5f3efa5b59807b073fe637d4ccb0a566a13f3b0a8b42dce51198286efc6cbabb6f0f89b634cbd1eda8bd9cad621425b2
   languageName: node
   linkType: hard
 
 "@cspell/dict-csharp@npm:^4.0.8":
-  version: 4.0.8
-  resolution: "@cspell/dict-csharp@npm:4.0.8"
-  checksum: 10c0/b55dbe323b973e0e98d76a17205b103fbb52dec01d45d55aa06a14f1acc6c8bec259f7923bbe6138d1af2b11463969d920214ce0fc6e89eaf6fa08f86b10184e
+  version: 4.0.9
+  resolution: "@cspell/dict-csharp@npm:4.0.9"
+  checksum: 10c0/c95eee8041fbd7b1f15e0f68ff60bf57ee59dddfbdb55f5b78eb6a2e137353f02548e67265e6a006e4a8c5f15b14c6e2a4b8dfbfaf899941379240d798d5aaf1
   languageName: node
   linkType: hard
 
 "@cspell/dict-css@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "@cspell/dict-css@npm:4.1.2"
-  checksum: 10c0/55d376c7a4cb879191281dcd1b2951488187d0ce9b50e94b120c2e6dabf47e1d12d243a94238e15245b70c13b3647b19bc28fdd9c778a32315b120cfb10ceb78
+  version: 4.1.4
+  resolution: "@cspell/dict-css@npm:4.1.4"
+  checksum: 10c0/666b2c6081707572084b889aac2bcbd34d7d6d913f8df9c2d274581036645632f4953c0519ecbe7a967fd9d2a15a122395ce095fe33315bafa7e9eaebd971aaf
   languageName: node
   linkType: hard
 
 "@cspell/dict-dart@npm:^2.3.2":
-  version: 2.3.2
-  resolution: "@cspell/dict-dart@npm:2.3.2"
-  checksum: 10c0/1c0842ff09785aaf2bc2e68f4c05ec5e20331f3fce1503ef5a87305feb223f6e23404c68e4991bb90c6473825a7f8cd65b3ed86eef0d8032d43b13558ddb1753
+  version: 2.3.3
+  resolution: "@cspell/dict-dart@npm:2.3.3"
+  checksum: 10c0/fcb73bd6abf251b30726849e471b1696a3b1aa632aa6cbbc9f9a0b6edf021eb9e94ee0b1f54b9834be1d9de2e2e58c17b5784cb0e15c2f12c4af73c7db2ffd95
   languageName: node
   linkType: hard
 
-"@cspell/dict-data-science@npm:^2.0.17":
-  version: 2.0.17
-  resolution: "@cspell/dict-data-science@npm:2.0.17"
-  checksum: 10c0/f1849a044d6267e3528d69f0d49a17341f9006a8b4fe96eeaf246b40636f5641022704653769ddf135908a5e7a0e8b335afdaec404cd681094c7c6f95ff07f52
+"@cspell/dict-data-science@npm:^2.0.17, @cspell/dict-data-science@npm:^2.0.18":
+  version: 2.0.18
+  resolution: "@cspell/dict-data-science@npm:2.0.18"
+  checksum: 10c0/94c47bd2ecd32db57ffcbcf23fe3cfe5d4997e54d9a753243b4688710f78c5a29de94f4c3d06e6fff6059fe4cc8d205a0fd3922604926b66f6db3b46ba8b0aa4
   languageName: node
   linkType: hard
 
 "@cspell/dict-django@npm:^4.1.7":
-  version: 4.1.7
-  resolution: "@cspell/dict-django@npm:4.1.7"
-  checksum: 10c0/a77f0be1bbd9b004ae15dfb86158b3520dd6e1c525efe72c9cd3e70973d86ec98dc9f464b317151c251ab7111d0a66c74174b6f219123f0fc704f61fd545ffc4
+  version: 4.1.8
+  resolution: "@cspell/dict-django@npm:4.1.8"
+  checksum: 10c0/7d89ecac230a82800f74f06d6ca1be60a9d5aaabc79795fa781931aa5f5fb3c34d96e9400f1df45e1d6d14459c921a86a80e7a40d7c3c89e1b75e72925f97127
   languageName: node
   linkType: hard
 
 "@cspell/dict-docker@npm:^1.1.17":
-  version: 1.1.17
-  resolution: "@cspell/dict-docker@npm:1.1.17"
-  checksum: 10c0/1aaa4ffba7842b9044d1c4c6ae704907e6be3d8407c7feb986b3b7efa2e0139fc2ea3c3ad955d7ba4c92b5f577e05648ffc00a2a27b76d2bb93acde431452e58
+  version: 1.1.18
+  resolution: "@cspell/dict-docker@npm:1.1.18"
+  checksum: 10c0/a302ac273739acb1c165790d97977416d6033373318c8f938b5e6e672f3a59f531541447816e6e6a29fc31a8b93c484bdc8120e214658fd8260ae14e729f82d0
   languageName: node
   linkType: hard
 
 "@cspell/dict-dotnet@npm:^5.0.15":
-  version: 5.0.15
-  resolution: "@cspell/dict-dotnet@npm:5.0.15"
-  checksum: 10c0/aa8f3a3551290db90c920302cef85eb39d6e8f8ead3ae0f10407030733d999928922616cef1a36ea449f4ed048ff237e6007f50ae82ee946596464635e3b16cd
+  version: 5.0.17
+  resolution: "@cspell/dict-dotnet@npm:5.0.17"
+  checksum: 10c0/ebc150dfe872681fb2f9f84c75b7ee94ce846a15ac1d281baff7de8669bb06685f6b035ff3f0ebfa23cc2a897a37df17097bb27ef0cd5844493727d4cf3fe500
   languageName: node
   linkType: hard
 
 "@cspell/dict-elixir@npm:^4.0.8":
-  version: 4.0.8
-  resolution: "@cspell/dict-elixir@npm:4.0.8"
-  checksum: 10c0/fe63aace353de8a134102764a58344fe755f27276fddcdf7e858d250ee13732a58f37f940c13bae7080fc286cb5b327ed168d201758da49243a1e45f42512c5f
+  version: 4.0.9
+  resolution: "@cspell/dict-elixir@npm:4.0.9"
+  checksum: 10c0/1ca86ba82b1a069693381e23c6a06c857cd957c4c5de7c0308d7a61ede38e8cb5aa4a22bb52a4f9a6ec0f4900d8ff7f4fe49fe38de0c82793fc29d8b15d3472a
   languageName: node
   linkType: hard
 
 "@cspell/dict-en-common-misspellings@npm:^2.2.7":
-  version: 2.2.7
-  resolution: "@cspell/dict-en-common-misspellings@npm:2.2.7"
-  checksum: 10c0/ef3399e61697eb1946c4895e3aa716a64272068bb91a8d8d50c611e488520d9f382d14f6520525d6b8cc079bce9f2ed95a0dabb582786aa1c079516b1b16466e
+  version: 2.2.10
+  resolution: "@cspell/dict-en-common-misspellings@npm:2.2.10"
+  checksum: 10c0/85fd53b4c5d19f7297b955e869dcf164c66fc9540d74913196ce1a635613ba9cdf69c613024c19adf2b1b6a2db24a69c748a20df651059c6648104bfcd082a14
   languageName: node
   linkType: hard
 
 "@cspell/dict-en-gb-mit@npm:^3.1.32":
-  version: 3.1.32
-  resolution: "@cspell/dict-en-gb-mit@npm:3.1.32"
-  checksum: 10c0/43f32087eeac4f3764575735854f36898b140bbc8a7b6165ecfb3547b9340c3dcd2b540c9d1062bcfa11eb601f5bc591febd2b7c3186d3cd5185e6181490cdd7
+  version: 3.1.35
+  resolution: "@cspell/dict-en-gb-mit@npm:3.1.35"
+  checksum: 10c0/33a05601f47934e0509734c8219b51b9ec7ba249d93594d9d981ba96f2158c0233f3509efee9c5a064e30f7b4372756a43ddf4e6f054d08a5d5da9d841663286
   languageName: node
   linkType: hard
 
 "@cspell/dict-en_us@npm:^4.4.43":
-  version: 4.4.43
-  resolution: "@cspell/dict-en_us@npm:4.4.43"
-  checksum: 10c0/a5535f5e52e2a1eecfc15c4748c3012d26fef1f970b6e1c7da5ab013e5d438ec5859173e8852f07449f6d646743849f70471e01baf9ee528498eec6f35a54c25
+  version: 4.4.46
+  resolution: "@cspell/dict-en_us@npm:4.4.46"
+  checksum: 10c0/ef71689a0e19f400a85cb3d5ac61e204abe89fb7f4e66a9b5c306850e5061646da05b169d1e4d13ad613037907f0822e1ad749847dee79f7a3e1ccc2197796cf
   languageName: node
   linkType: hard
 
 "@cspell/dict-filetypes@npm:^3.0.18":
-  version: 3.0.18
-  resolution: "@cspell/dict-filetypes@npm:3.0.18"
-  checksum: 10c0/b7a223eacef51770ed844b48b64d92b05b41a0a2ecbb6856ba8758fe8e444ca5f4252ecc511ac00ec1d12c1b12aef1198865f612cceaaf6d304c92b049a739cb
+  version: 3.0.19
+  resolution: "@cspell/dict-filetypes@npm:3.0.19"
+  checksum: 10c0/b60ef41d0a23d913fca3fd5331fb9703c081f0feb99f2e39c565f5d95161afed7d0c84a4366773ef3b966a95e4d43f883c9abfbe97bf4502e0cb77b649acbf24
   languageName: node
   linkType: hard
 
 "@cspell/dict-flutter@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@cspell/dict-flutter@npm:1.1.1"
-  checksum: 10c0/77e4533e6e7a38261ba2d744ca0c3aabb78f79b1ba6a2fde32169e475e5f940a526503097e520807155a0d8d0c16db346968873a32f1e99393be687da505e1b4
+  version: 1.1.2
+  resolution: "@cspell/dict-flutter@npm:1.1.2"
+  checksum: 10c0/aa6d7e52379a8c60265f24ef767943e3c21b7efe0413ce75ec3945fa2b66768d1f2326976cebd9e6ffb840975a45340ba125fc7ccd0b4f6249951ac046961cd8
   languageName: node
   linkType: hard
 
 "@cspell/dict-fonts@npm:^4.0.6":
-  version: 4.0.6
-  resolution: "@cspell/dict-fonts@npm:4.0.6"
-  checksum: 10c0/73095a5bb3ec6ca24c7f01298b8344646005c0c05857b24ae106d7f795acf0b7107f4aaa677224c899d7aad7d0383f9f82dddd11a6b4cf3b26e3e5166b222674
+  version: 4.0.7
+  resolution: "@cspell/dict-fonts@npm:4.0.7"
+  checksum: 10c0/add5fbeb33c3d8532a9603a4b708b1c7e914574f5d75555e74b6838e18af63324d670c81ef995a24a8387aeb25e577a8c5832e631bb909a7a61e1eaec0dd0eee
   languageName: node
   linkType: hard
 
 "@cspell/dict-fsharp@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@cspell/dict-fsharp@npm:1.1.1"
-  checksum: 10c0/919de1f2a29d646781cb3114985f2730cc5ee0a253dc03c225c4430e73659e1189891fa7fa09c43179437e7386f4094e41d23d754b0a99a342344986094e2846
+  version: 1.1.2
+  resolution: "@cspell/dict-fsharp@npm:1.1.2"
+  checksum: 10c0/ed3db8aa160a283d7e895ec888e42badc78270e1cee7b6b6ced8393433cc0ae602efce9226cc7637c12c491efeaf651c1d55fcefbea193afd9615ff8da4d2a14
   languageName: node
   linkType: hard
 
 "@cspell/dict-fullstack@npm:^3.2.9":
-  version: 3.2.9
-  resolution: "@cspell/dict-fullstack@npm:3.2.9"
-  checksum: 10c0/a13d08099d1048797fe37d2a654846ff5086193bd29d57b62423ebc74f6c08c9f3b52c49f08b73d6bd09cdb393b70351f85f151893a20a5f8c858e474dd42e75
+  version: 3.2.11
+  resolution: "@cspell/dict-fullstack@npm:3.2.11"
+  checksum: 10c0/a67f82be28608e5967345f027652037d33dc6cd6984ff98b6de8f953f45e729061475ea7069c2824754d43a37379c30f8fdb236fd5b7e5d7f236a923f3187d25
   languageName: node
   linkType: hard
 
 "@cspell/dict-gaming-terms@npm:^1.1.3":
-  version: 1.1.3
-  resolution: "@cspell/dict-gaming-terms@npm:1.1.3"
-  checksum: 10c0/5fdd2e9c3caeb61c1830c525736b951b2ae9b8fdfdc219625550c5d3221c69b0e2a8b822e53b0f90dce6187e56b67999073ba30c42672746080861df7370458b
+  version: 1.1.5
+  resolution: "@cspell/dict-gaming-terms@npm:1.1.5"
+  checksum: 10c0/2008888b0cfa0dc7b0c30f1b96f1247c166df095558446de9d096ef1f3737cd5b1158aff6e808fecc3dbc4a8c04d20ca19a0070606b41167eaee209ed8a26a61
   languageName: node
   linkType: hard
 
 "@cspell/dict-git@npm:^3.1.1":
-  version: 3.1.1
-  resolution: "@cspell/dict-git@npm:3.1.1"
-  checksum: 10c0/a4b73a8232303a49593f7845c8231aca8a231ae9ada741cf543689ec6c35559e06ef610fe78e2068f8847331a084cbafbc16c38364a6fcfc282d04ac447afdeb
+  version: 3.1.4
+  resolution: "@cspell/dict-git@npm:3.1.4"
+  checksum: 10c0/2d43a7e157bd5e226379c342769eee669c946885cca3a7561b39de299c7dea7e7a0c476e5daeb4d3a006a47cd06c261521866aeef04020af858064ead3fe7325
   languageName: node
   linkType: hard
 
 "@cspell/dict-golang@npm:^6.0.30":
-  version: 6.0.30
-  resolution: "@cspell/dict-golang@npm:6.0.30"
-  checksum: 10c0/fad14d491f2bdc717c6252c1e7a3c731056509ab6d58a7e488beeb29a51bcd4ff50ed055bc8afeb47f3888b50b48c906d73ece87c03cc8e1b38b28c3ac24a811
+  version: 6.0.31
+  resolution: "@cspell/dict-golang@npm:6.0.31"
+  checksum: 10c0/344ce68de99ae58fcb412050e80a6789b412f959195a84fb3307a4ba8411c2a123b2df789e26ff7862a89eb0f65babe0e512794853c00e53bcf2cee1f5d1d44f
   languageName: node
   linkType: hard
 
 "@cspell/dict-google@npm:^1.0.9":
-  version: 1.0.9
-  resolution: "@cspell/dict-google@npm:1.0.9"
-  checksum: 10c0/f7e10353f97910a884f1d5ea4e60d4dd5a475ab27b669e97ade88669b1726eb4ed7c4f2ae5e3a227da77a15433ca3b6faba8d8700ff431b31c812d3c5329c8e4
+  version: 1.0.10
+  resolution: "@cspell/dict-google@npm:1.0.10"
+  checksum: 10c0/dd4584b39a5f7460c0d8bb6527e3c119dd27d17fa05d750aaccc8e076225ffafda3867d9f2b0d6fc81ec8c7a71b754058ba4e7c25c3d78848edb34d97e66e6bf
   languageName: node
   linkType: hard
 
 "@cspell/dict-haskell@npm:^4.0.6":
-  version: 4.0.6
-  resolution: "@cspell/dict-haskell@npm:4.0.6"
-  checksum: 10c0/cb8a179e26190ca333789dcbd1dae3c03ec28a8d4dd99756e770c9cf837e66a78f291e6db0d8ea7763cdbb968b0369998c593978a3bb52a9b38aaa4ce8746b3a
+  version: 4.0.7
+  resolution: "@cspell/dict-haskell@npm:4.0.7"
+  checksum: 10c0/475ea8418cf7a4af8f2e5861d50869cdd746325db719757f5aab146102748a5a6dfcb919db3de3dcca8b990617ffbb37eeecf9c5375c3d87d1bf1603616eb477
   languageName: node
   linkType: hard
 
 "@cspell/dict-html-symbol-entities@npm:^4.0.5":
-  version: 4.0.5
-  resolution: "@cspell/dict-html-symbol-entities@npm:4.0.5"
-  checksum: 10c0/8278b8cca06e6d3654e81b1809227ff1d64e053f79308966ea601194ce51fa3a385dde6844509b26223de70d034e60a85c604a729f021c0de63f8a5e6f29b0ce
+  version: 4.0.6
+  resolution: "@cspell/dict-html-symbol-entities@npm:4.0.6"
+  checksum: 10c0/8b1d65bb43b13a7939099c4dd31ec18e107c61bb7327d30d48b09b4eb32895f955c465ec67ce0375d4b7ff2a10a2374dc04501bb8c4568e05c3876863b5b3568
   languageName: node
   linkType: hard
 
 "@cspell/dict-html@npm:^4.0.16":
-  version: 4.0.16
-  resolution: "@cspell/dict-html@npm:4.0.16"
-  checksum: 10c0/e17fb289a839b9b17debdc1398baaeb90bab1c15d1f86846d22cc60d62c9f96726c96c88a1290514e127359235307b5a0e8672a8c4c7f820d1672d255d69364e
+  version: 4.0.17
+  resolution: "@cspell/dict-html@npm:4.0.17"
+  checksum: 10c0/cd75aa757ac7654142d80dad2c770eb1cfa26aed696ef347d66d27970634235c1c63e6811f7ebe953e535e886ef4c358995650dcc291f776b85b1a789082d5fa
   languageName: node
   linkType: hard
 
 "@cspell/dict-java@npm:^5.0.12":
-  version: 5.0.12
-  resolution: "@cspell/dict-java@npm:5.0.12"
-  checksum: 10c0/aba65f3762350c7e9381f5dc174d3cd1292379eef6b426e1561aeca3476c63268a10b99cfcd7b8cd15bbaef8dfa7abb914a3f34f211c504064a22409a1441923
+  version: 5.0.13
+  resolution: "@cspell/dict-java@npm:5.0.13"
+  checksum: 10c0/50326a74933c37abba853c964f43b6c94a3df718e1f33bf5cd54644b38f480fc7c3faab8f56c4357e48b54961db1a06bb4a368ec590c8cf60be7a3c4c0d0c9fa
   languageName: node
   linkType: hard
 
 "@cspell/dict-julia@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@cspell/dict-julia@npm:1.1.1"
-  checksum: 10c0/6dbc4c17bbee1a95491bf77b9438924852e9393699ac24e02a0b6846fdaf00a6ed5baafa94aa91a6f50016c3ab43c399ac814afa6504518da7e2f26a97ff3d0e
+  version: 1.1.2
+  resolution: "@cspell/dict-julia@npm:1.1.2"
+  checksum: 10c0/c1bc229925acbb10204a85470d6e5abca2f3d068362cf3272c5d6ccdf605f477aaabccea72300f79375cfbfd0937f99c51f8c9f2f4af636970cd0a500b426df0
   languageName: node
   linkType: hard
 
 "@cspell/dict-k8s@npm:^1.0.13":
-  version: 1.0.13
-  resolution: "@cspell/dict-k8s@npm:1.0.13"
-  checksum: 10c0/cc5c4a24ead0bc51cd1cf705c847f0290b8dc33f7230b4438a33f3a1d6e75d825dedaa9c544c2ac9382160f31429000e0c7887b6aad7f6eff843db44ddd2f71d
+  version: 1.0.14
+  resolution: "@cspell/dict-k8s@npm:1.0.14"
+  checksum: 10c0/742f86076577a14a67ca603662c7d403d779023846646b2b74da40519f748e1d7d4c69d5ffce900b689af3fd0673c51a6fb02064924882b65962561507e2c650
   languageName: node
   linkType: hard
 
 "@cspell/dict-kotlin@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@cspell/dict-kotlin@npm:1.1.1"
-  checksum: 10c0/45d0efc3701007b87e562d434eae8b05a16f730b28dd6d3ec237014d1b87dfa49075b57fad1acdb7b7939c64777f5238b991379debd9a45d91a3193a1e3481fc
+  version: 1.1.2
+  resolution: "@cspell/dict-kotlin@npm:1.1.2"
+  checksum: 10c0/73cc9b06772b18c0581714d437d91a89f048a0a3b8509bea15926f87372e138591673d5a50c92e70ac96f1f97c950a0f44e82e3eb04d3d30eab1faeca0a4df85
   languageName: node
   linkType: hard
 
 "@cspell/dict-latex@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "@cspell/dict-latex@npm:5.1.0"
-  checksum: 10c0/e806722c0ff1581a069245cb297b954f8e24fb6e1942f2547b0fee7783fc9b59d08fe2d2c7ddf3f7f9eef60d783ac9a4290f37956b9723b13e21c9422d7962b0
+  version: 5.1.1
+  resolution: "@cspell/dict-latex@npm:5.1.1"
+  checksum: 10c0/df201b3cc220ca71eedab5ebe24db2ac1c681de12018688a577091c8886e092408cd24f2d32639ea2f8bc3a86f85355594ab103f8121d0dbfd7a6cac2009b569
   languageName: node
   linkType: hard
 
 "@cspell/dict-lorem-ipsum@npm:^4.0.5":
-  version: 4.0.5
-  resolution: "@cspell/dict-lorem-ipsum@npm:4.0.5"
-  checksum: 10c0/dd28957e60f4f68baec72fb69196394b9993fcadadcf018c58de75bf89434e4cd49e694cd33dccfcd18d4f65e489f37d284044ef75615613369e0a72dd2ec974
+  version: 4.0.6
+  resolution: "@cspell/dict-lorem-ipsum@npm:4.0.6"
+  checksum: 10c0/b2779723231bdb989bc7583a7388b6bfb9ca365c66dedeb28c141668b273f536a07422839a003e3bdc21d11d54329d13315fbdd3996d1e5c33f57975453d5bd0
   languageName: node
   linkType: hard
 
 "@cspell/dict-lua@npm:^4.0.8":
-  version: 4.0.8
-  resolution: "@cspell/dict-lua@npm:4.0.8"
-  checksum: 10c0/24dd577a75bcc5fcd194a337fdcb7a443f239b1b22f7392787ed8e9fd82f03f14b524a5f49a394c2d372ba493ab6cb3aebe7219da69e4565404b11cc29a909a3
+  version: 4.0.9
+  resolution: "@cspell/dict-lua@npm:4.0.9"
+  checksum: 10c0/4fc9095eebe8abda4c126f99ea4f6f0ecfb6ed2827fff9e02533575f31132055b93e27aa6a6da3ac18ddba94404418d1634d300aaea9ed9eecd076e771da92fd
   languageName: node
   linkType: hard
 
 "@cspell/dict-makefile@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "@cspell/dict-makefile@npm:1.0.5"
-  checksum: 10c0/ee6ae5472493cb5fde7326c4ecb9e036b8a3cd348c3c06c2cbe5ce420a13776bd8f6fb0709f2f5bb62f745ea4d1fa63d59e533fbce13bde07743867f77818e86
+  version: 1.0.6
+  resolution: "@cspell/dict-makefile@npm:1.0.6"
+  checksum: 10c0/eb0cb55b9c999d0993c7d1e62906520a95ae1e25b26a20ae6ceb6119be3681f9d14eb9bfae3c6f5737f1023eec5af5f32499af54684f23d83bd338c7ff619b8f
   languageName: node
   linkType: hard
 
 "@cspell/dict-markdown@npm:^2.0.18":
-  version: 2.0.18
-  resolution: "@cspell/dict-markdown@npm:2.0.18"
+  version: 2.0.21
+  resolution: "@cspell/dict-markdown@npm:2.0.21"
   peerDependencies:
-    "@cspell/dict-css": ^4.1.2
-    "@cspell/dict-html": ^4.0.16
-    "@cspell/dict-html-symbol-entities": ^4.0.5
-    "@cspell/dict-typescript": ^3.2.3
-  checksum: 10c0/e9d7a09f439269d79c6077031219dc5d08573b54ff6c44f775ed76a2168a97a6e57bd50186fd1429fa5aaaf7dcf3594274114f8221bfe462cf9b17d682375e3f
+    "@cspell/dict-css": ^4.1.4
+    "@cspell/dict-html": ^4.0.17
+    "@cspell/dict-html-symbol-entities": ^4.0.6
+    "@cspell/dict-typescript": ^3.2.4
+  checksum: 10c0/16812cef31823f63525de419ce30d3229066c85d9e3462aca573234b7da87ad06b909c26e7bbca3beee88073489b7c005ca1ffc6056716068b3c5773a32c934f
   languageName: node
   linkType: hard
 
 "@cspell/dict-monkeyc@npm:^1.1.2":
-  version: 1.1.2
-  resolution: "@cspell/dict-monkeyc@npm:1.1.2"
-  checksum: 10c0/d07ca010bd61edf5b170d96c4270eef42c2446c518948cdfce8d300731ee0395af483a0847afffe878e5668956fb837e698c330c4cf3083b32911e0f8ba2e83e
+  version: 1.1.3
+  resolution: "@cspell/dict-monkeyc@npm:1.1.3"
+  checksum: 10c0/1f0a98560e27c904d360dd19961082f9b9ebcf05092f1c8bb2fad17baddf810926152a701baa6279533194060f99004101035ff2675dc4e9fd5e9006e56c7a08
   languageName: node
   linkType: hard
 
 "@cspell/dict-node@npm:^5.0.9":
-  version: 5.0.9
-  resolution: "@cspell/dict-node@npm:5.0.9"
-  checksum: 10c0/129fa7cd204e26769829912a8a64225af45b5cf0438f597329966e1c3db5ffca04b4c426d9cee594f271d14500e11319bc7ed371207cb18d73966000303e3072
+  version: 5.0.10
+  resolution: "@cspell/dict-node@npm:5.0.10"
+  checksum: 10c0/6fba72c2225bb1c86ed9fbd9c51ccf468f4ccb91a885df2783bb77e8f6008f8b97eaca4c32c001a94ff667c93faa40196946a3bcb33f1b667fcf83051d2faf74
   languageName: node
   linkType: hard
 
 "@cspell/dict-npm@npm:^5.2.58":
-  version: 5.2.59
-  resolution: "@cspell/dict-npm@npm:5.2.59"
-  checksum: 10c0/98b63eb410e6bb95f95d9441cb862d794f128c6826bf2721c1ffec68d8f5b6c32c128b4d55ea95cd90b7b0e0ade3b65877ee5bb8ccb5d7f2b29f0238907195c9
+  version: 5.2.62
+  resolution: "@cspell/dict-npm@npm:5.2.62"
+  checksum: 10c0/b2ecc56a890260abcb47262fdf400719644635285972e1d0b05069c844527b08215a22e1cd2dd3134420835573de4251179d161ffc5b9f3f32bee47eedcaf31a
   languageName: node
   linkType: hard
 
 "@cspell/dict-php@npm:^4.1.3":
-  version: 4.1.3
-  resolution: "@cspell/dict-php@npm:4.1.3"
-  checksum: 10c0/e71dfea32313294aeefa4b1376ee74d7067d31a6094585217a3321e33f4dfe17be4fc75575ef6279c5faf5bdd81e72b128c19b0c8202c081a322a53f081bc54e
+  version: 4.1.4
+  resolution: "@cspell/dict-php@npm:4.1.4"
+  checksum: 10c0/49c183d67125218083238ff3bc005f9da6c662fcfce80d91cbb7f26f2bab25a0e13307d4f0a0e6d470e5fcb7e4448957d579d7ae0a171a250b26faee7a1ba8cc
   languageName: node
   linkType: hard
 
 "@cspell/dict-powershell@npm:^5.0.17":
-  version: 5.0.17
-  resolution: "@cspell/dict-powershell@npm:5.0.17"
-  checksum: 10c0/4f0dd219e37eb97ee06ededa6f6f4d8352d570741fc1d6b78737e4d3dc5f3842f8c3e4b2da9cd8d8131ec8d93a551c69ca0dacc49e902bf9c78f11db1c6d3c4d
+  version: 5.0.18
+  resolution: "@cspell/dict-powershell@npm:5.0.18"
+  checksum: 10c0/0c9ec79eb5cdb2825c47c94796abe5ea61e05fb2b5dec6dd526d5e4084fd5ff535a46915d7536f5652b1ed9f9c564093905fee6a9fb880da077892feb5e957c6
   languageName: node
   linkType: hard
 
 "@cspell/dict-public-licenses@npm:^2.0.17":
-  version: 2.0.17
-  resolution: "@cspell/dict-public-licenses@npm:2.0.17"
-  checksum: 10c0/4400833f454c95dcdbb1c22f84863c967be92a29aba68c0f9bb8ac1050bc447b1276486034ef6a68a99493eabe60a1918cb6f8877990ba1ee4dbfa99d8dc69b9
+  version: 2.0.18
+  resolution: "@cspell/dict-public-licenses@npm:2.0.18"
+  checksum: 10c0/fd1aa345df1b5bd9d5393243d9821ee09f6d6c2dd4167514e984c4b18127aa70f9c0e1d2d2ca7ff240ec45ab447bb27788abe54e367bda30968ecc77904bec0a
   languageName: node
   linkType: hard
 
 "@cspell/dict-python@npm:^4.5.4":
-  version: 4.5.4
-  resolution: "@cspell/dict-python@npm:4.5.4"
+  version: 4.5.5
+  resolution: "@cspell/dict-python@npm:4.5.5"
   dependencies:
-    "@cspell/dict-data-science": "npm:^2.0.17"
-  checksum: 10c0/b92a4220edf66dd3cc904f6375639398cf98d8dda082ed0266ceeab442f9c63f0e31e171af7d3c31f475294606171c17951a2e3eb0ef9ee8428eb4d538f10345
+    "@cspell/dict-data-science": "npm:^2.0.18"
+  checksum: 10c0/73ab8d938b37d1a8b5d5356b76ed34aca0d0fa18fcb0da6f6119996927cebeb2320bacede66347179a50109c22c17500b01e8eaa6e7412eb5871ac1b650e76f8
   languageName: node
   linkType: hard
 
 "@cspell/dict-r@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "@cspell/dict-r@npm:2.1.1"
-  checksum: 10c0/ff36a7f8669dde33e09d824de487bbab584c0105c61c97f38375835664a42566874051891d8ede7ac134bab4bd84c12bd333800d9c548386086ac496a87fd576
+  version: 2.1.2
+  resolution: "@cspell/dict-r@npm:2.1.2"
+  checksum: 10c0/98e6ea6634ac92d0bdfe1ec24857b1138d87ee22a4215f19aa05d9e8deb7bff34a42ef2ddbc54dc76cc6e6eb4d6d5aff2331bb83e62a208be5e74da10ef8d52f
   languageName: node
   linkType: hard
 
 "@cspell/dict-ruby@npm:^5.1.4":
-  version: 5.1.4
-  resolution: "@cspell/dict-ruby@npm:5.1.4"
-  checksum: 10c0/cf11eefdeb9b0bce9f9950429e9d4593d5d33f448f474bbee6e950df7c91aa75c0b6222004f649944970b372315776ead79b662afa429c5426e3369f94493eeb
+  version: 5.1.5
+  resolution: "@cspell/dict-ruby@npm:5.1.5"
+  checksum: 10c0/21101d6f7f546501933355507dcbb1cd16c67708de0106166066a8bf16ae27e2900e6559e2713a6b9fc5a5f776f2251839063049485bbabc299b7137b3fd9b38
   languageName: node
   linkType: hard
 
 "@cspell/dict-rust@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "@cspell/dict-rust@npm:4.1.2"
-  checksum: 10c0/ccee1ef1652f8855f2fee1c5b7c173eda9660f0c7f1eadb550ab2e4e8e2ee2e31eee903e294a32052996fed4045907b0a53383f6fe74d28a04de94a4ac69a29d
+  version: 4.1.3
+  resolution: "@cspell/dict-rust@npm:4.1.3"
+  checksum: 10c0/dd1c36385dc448f407029cb1acb173db549adabcc69b2fad25d3171f9962a03650af0bf138fab9ee16e3e314f841cb3824ba0d8a0671fa8f169a1e4fd81148b5
   languageName: node
   linkType: hard
 
 "@cspell/dict-scala@npm:^5.0.11":
-  version: 5.0.11
-  resolution: "@cspell/dict-scala@npm:5.0.11"
-  checksum: 10c0/793666d9811eefbcd957e69f8e076a4794b40ab0d4a392ca7c95725c0797bc2df99b020c20f1f7835e62ef7e5a506c8159df86de9281e0ab52692bdf1e6a2d62
+  version: 5.0.12
+  resolution: "@cspell/dict-scala@npm:5.0.12"
+  checksum: 10c0/6fcc13af4ca38a4aa1c3ad265ab90ca50ccdc23ef0c4d10aa864f8d316395441fd1dec6ac4e016b16f3abcd0c16e1bf819db0b66040cf99d7c2cc87528e6cb68
   languageName: node
   linkType: hard
 
-"@cspell/dict-shell@npm:1.2.0, @cspell/dict-shell@npm:^1.2.0":
-  version: 1.2.0
-  resolution: "@cspell/dict-shell@npm:1.2.0"
-  checksum: 10c0/dd62330908f1d70744178365b36b82e031bb967bd6002fe34ba86863a26fddfdd075e364b397b2404123cd435be8261fc5809068d89027bbf7eb246daf1b491f
+"@cspell/dict-shell@npm:1.2.1, @cspell/dict-shell@npm:^1.2.0":
+  version: 1.2.1
+  resolution: "@cspell/dict-shell@npm:1.2.1"
+  checksum: 10c0/ec1f774ec8c4e034f962c4280e9c4816f410159ac20ee0cda81612eef590921893a90bc79e1750db6dd6fa89218b7378128493f4298b7ada52859b0a9738272f
   languageName: node
   linkType: hard
 
 "@cspell/dict-software-terms@npm:^5.4.11":
-  version: 5.4.11
-  resolution: "@cspell/dict-software-terms@npm:5.4.11"
-  checksum: 10c0/80580666e017a904280ef699ec69e78ee553cff4e91e3065d3c696440ea9ebf81f6bad57a4eb2089c19324a599c24ecd7c6574c3f9ceb50649dbfd9ae4081eac
+  version: 5.4.16
+  resolution: "@cspell/dict-software-terms@npm:5.4.16"
+  checksum: 10c0/dfb3acb68fbb8360b6265213444dcf36cc1d2723cf548053d84c09b7d78fff5533d8dea14ff3d4a325ed894c05fa81f8cbb066e27d0af628116dc18258d6bb93
   languageName: node
   linkType: hard
 
 "@cspell/dict-sql@npm:^2.2.1":
-  version: 2.2.1
-  resolution: "@cspell/dict-sql@npm:2.2.1"
-  checksum: 10c0/0e4e763a81669226cd54888546b0cffb12b66be0f945e97c1ea11638a3e4a074408bafeac10a7cf455781a0e5d55b41f5b0ff6fb0d58ae0b043dc1f37e792d51
+  version: 2.2.2
+  resolution: "@cspell/dict-sql@npm:2.2.2"
+  checksum: 10c0/cec6132c287d6a842d24758edd23901f9997ab9854be56a2f55a909e6eab2ce0921051e55d7ed506cf445bc2793f56ffc0c3bdbc3a9ca4d5272d8ace5679a32e
   languageName: node
   linkType: hard
 
 "@cspell/dict-svelte@npm:^1.0.7":
-  version: 1.0.7
-  resolution: "@cspell/dict-svelte@npm:1.0.7"
-  checksum: 10c0/08aaf8818c6626bb330359d9682893daade5884105421db6916636a54423f043b706d49a3ad0b07fe05e7751753f9fa8dda1ac6c11662d6f16741c87f30d0c2a
+  version: 1.0.8
+  resolution: "@cspell/dict-svelte@npm:1.0.8"
+  checksum: 10c0/0f0b4251f0d9e1e8e65a8eb1e554298772816862c5767ca5bcf144f0788fc1d2534edf93c1a3e1dfd6f4f852906005f22399d4afa8526a6f2df22775a76aff28
   languageName: node
   linkType: hard
 
 "@cspell/dict-swift@npm:^2.0.6":
-  version: 2.0.6
-  resolution: "@cspell/dict-swift@npm:2.0.6"
-  checksum: 10c0/ef8e5a6a63dd29055fd614a4d29e50b81fb88db166bb239a15279583def70786f6f3eb63e0071f771efe35b94739d22e5d48ccb4542dd0f217b71229f93a6377
+  version: 2.0.7
+  resolution: "@cspell/dict-swift@npm:2.0.7"
+  checksum: 10c0/6f24c5e27e90f5d577ea02999697017a4c21d67794b049dd930ead1e25b17d0b5a26de875e751db02610bde59a7e14a9eaf5458f14c638beaf076f4f7320d95d
   languageName: node
   linkType: hard
 
 "@cspell/dict-terraform@npm:^1.1.4":
-  version: 1.1.4
-  resolution: "@cspell/dict-terraform@npm:1.1.4"
-  checksum: 10c0/30493d25eb3e1ab3c643d16b74dcb6a82d7565525bb0500bf4d4792b4f3e5ecc9eadf30399543cea2edab92fa92455006340fd509719a84296342e6f19075c41
+  version: 1.1.5
+  resolution: "@cspell/dict-terraform@npm:1.1.5"
+  checksum: 10c0/bc4029a681badc74a52cc2dec7b89a56bd0001add23ef3521f99da14794fe1a69d3d5cafa752dde97155ec87030fabf0d2f0274e2b808cec95ded98c0e26499e
   languageName: node
   linkType: hard
 
 "@cspell/dict-typescript@npm:^3.2.3":
-  version: 3.2.3
-  resolution: "@cspell/dict-typescript@npm:3.2.3"
-  checksum: 10c0/b4bb34efa2f3ce120cf5a7d4aab4a49ffcb2aaa59c5d81aa5e2550e06d61738399e015c9e1447c1beb9fadbf6b084523be696ae9d5f9d3b63ea6f6189d280316
+  version: 3.2.4
+  resolution: "@cspell/dict-typescript@npm:3.2.4"
+  checksum: 10c0/096a5c4f4012c5466839cc2cc1a80b96edb86f7dcbd08a7c3f26a7cea47132589d33d86bb749b128b7c69f984ba4fc365372b9165a2c8ddb95ae60a29b01612a
   languageName: node
   linkType: hard
 
 "@cspell/dict-vue@npm:^3.0.5":
-  version: 3.0.5
-  resolution: "@cspell/dict-vue@npm:3.0.5"
-  checksum: 10c0/da4a1778095c8f56953d1f1934f41369e4e5c9b83e0862cd37782aae875820e8404f8dd3cd4cb2ea5be46370dd1698966f69b50121c75a50b8652414dc26f2cc
+  version: 3.0.6
+  resolution: "@cspell/dict-vue@npm:3.0.6"
+  checksum: 10c0/77c72ec9254aa45471642c1ab788354af7f900aa92af198d054a304a384bd4b2ac51408721b0cc0665bc09862abbac1a4226d20c3cc22d5ed510a69beecfdad1
   languageName: node
   linkType: hard
 
 "@cspell/dict-zig@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "@cspell/dict-zig@npm:1.0.0"
-  checksum: 10c0/bc302e117002c9d6ebfb5d3e085d9a6f2e65d63440deb9f137dce1d8a75650593f5b83d47488ab394cfbc173be032661dc36bc74c85b9826f60a7d2fc7955ffc
+  version: 1.0.1
+  resolution: "@cspell/dict-zig@npm:1.0.1"
+  checksum: 10c0/eb1a29c14763269f8e8af78dbbe7e356d4add62c1f9af8a51b711310a6c2355dc838b3c92d06531dd74c07154054be1cf971937f31974a67fe48ba117f55cd9d
   languageName: node
   linkType: hard
 
@@ -1097,15 +1097,15 @@ __metadata:
   linkType: hard
 
 "@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.3":
-  version: 1.2.9
-  resolution: "@es-joy/jsdoccomment@npm:1.2.9"
+  version: 1.2.11
+  resolution: "@es-joy/jsdoccomment@npm:1.2.11"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
     jsdoc-type-pratt-parser: "npm:~9.5.1"
-  checksum: 10c0/da6b00722de64e0ba233db4532fb631bfd1ff14338c44b6c6bdfda590ab0025ea8e5ea07bc0629d62bae1c20bd7bb71b862d83aba8d32da52813aaadee57df3c
+  checksum: 10c0/717d85ed9f201aa217409854c11ab52cc5ddd88acf5ff71c201ba6fce1965bb6af196b856460542e1ed4a05d83a40c2ccdf1f8a1aa306a5569d37501cfd4e0bd
   languageName: node
   linkType: hard
 
@@ -1528,184 +1528,184 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-arm-eabi@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-android-arm-eabi@npm:4.71.0"
+"@rollup/rollup-android-arm-eabi@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-android-arm-eabi@npm:4.71.1"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-arm64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-android-arm64@npm:4.71.0"
+"@rollup/rollup-android-arm64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-android-arm64@npm:4.71.1"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-x64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-android-x64@npm:4.71.0"
+"@rollup/rollup-android-x64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-android-x64@npm:4.71.1"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-darwin-arm64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-darwin-arm64@npm:4.71.0"
+"@rollup/rollup-darwin-arm64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-darwin-arm64@npm:4.71.1"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-darwin-x64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-darwin-x64@npm:4.71.0"
+"@rollup/rollup-darwin-x64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-darwin-x64@npm:4.71.1"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-freebsd-arm64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-freebsd-arm64@npm:4.71.0"
+"@rollup/rollup-freebsd-arm64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-freebsd-arm64@npm:4.71.1"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-freebsd-x64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-freebsd-x64@npm:4.71.0"
+"@rollup/rollup-freebsd-x64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-freebsd-x64@npm:4.71.1"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm-gnueabihf@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-arm-gnueabihf@npm:4.71.0"
+"@rollup/rollup-linux-arm-gnueabihf@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-arm-gnueabihf@npm:4.71.1"
   conditions: os=linux & cpu=arm & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm-musleabihf@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-arm-musleabihf@npm:4.71.0"
+"@rollup/rollup-linux-arm-musleabihf@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-arm-musleabihf@npm:4.71.1"
   conditions: os=linux & cpu=arm & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-arm64-gnu@npm:4.71.0"
+"@rollup/rollup-linux-arm64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-arm64-gnu@npm:4.71.1"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm64-musl@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-arm64-musl@npm:4.71.0"
+"@rollup/rollup-linux-arm64-musl@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-arm64-musl@npm:4.71.1"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-loong64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-loong64-gnu@npm:4.71.0"
+"@rollup/rollup-linux-loong64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-loong64-gnu@npm:4.71.1"
   conditions: os=linux & cpu=loong64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-loong64-musl@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-loong64-musl@npm:4.71.0"
+"@rollup/rollup-linux-loong64-musl@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-loong64-musl@npm:4.71.1"
   conditions: os=linux & cpu=loong64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-ppc64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-ppc64-gnu@npm:4.71.0"
+"@rollup/rollup-linux-ppc64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-ppc64-gnu@npm:4.71.1"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-ppc64-musl@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-ppc64-musl@npm:4.71.0"
+"@rollup/rollup-linux-ppc64-musl@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-ppc64-musl@npm:4.71.1"
   conditions: os=linux & cpu=ppc64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-riscv64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-riscv64-gnu@npm:4.71.0"
+"@rollup/rollup-linux-riscv64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-riscv64-gnu@npm:4.71.1"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-riscv64-musl@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-riscv64-musl@npm:4.71.0"
+"@rollup/rollup-linux-riscv64-musl@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-riscv64-musl@npm:4.71.1"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-s390x-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-s390x-gnu@npm:4.71.0"
+"@rollup/rollup-linux-s390x-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-s390x-gnu@npm:4.71.1"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-x64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-x64-gnu@npm:4.71.0"
+"@rollup/rollup-linux-x64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-x64-gnu@npm:4.71.1"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-x64-musl@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-linux-x64-musl@npm:4.71.0"
+"@rollup/rollup-linux-x64-musl@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-linux-x64-musl@npm:4.71.1"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-openbsd-x64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-openbsd-x64@npm:4.71.0"
+"@rollup/rollup-openbsd-x64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-openbsd-x64@npm:4.71.1"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-openharmony-arm64@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-openharmony-arm64@npm:4.71.0"
+"@rollup/rollup-openharmony-arm64@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-openharmony-arm64@npm:4.71.1"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-arm64-msvc@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-win32-arm64-msvc@npm:4.71.0"
+"@rollup/rollup-win32-arm64-msvc@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-win32-arm64-msvc@npm:4.71.1"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-ia32-msvc@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-win32-ia32-msvc@npm:4.71.0"
+"@rollup/rollup-win32-ia32-msvc@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-win32-ia32-msvc@npm:4.71.1"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-x64-gnu@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-win32-x64-gnu@npm:4.71.0"
+"@rollup/rollup-win32-x64-gnu@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-win32-x64-gnu@npm:4.71.1"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-x64-msvc@npm:4.71.0":
-  version: 4.71.0
-  resolution: "@rollup/rollup-win32-x64-msvc@npm:4.71.0"
+"@rollup/rollup-win32-x64-msvc@npm:4.71.1":
+  version: 4.71.1
+  resolution: "@rollup/rollup-win32-x64-msvc@npm:4.71.1"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1798,9 +1798,9 @@ __metadata:
   linkType: hard
 
 "@streetsidesoftware/auto-resolve-map@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "@streetsidesoftware/auto-resolve-map@npm:1.0.1"
-  checksum: 10c0/eeb1ebdb7f1e6676035ea3196f4559249c831989daefd66fb80a3e265ba22be2563d0fdabeefca12263bb79581c0b1fa0c4a707663a52f2558c72ba3801d32e6
+  version: 1.0.2
+  resolution: "@streetsidesoftware/auto-resolve-map@npm:1.0.2"
+  checksum: 10c0/8067a4ec7fed241d0f10a1940ac61c5721eaa4a63cab86e7d4f2e92e23cce8322f8b566d4b131969d3caa2466d0d288e48a79081b53ad73dce25ba6e09feb0f5
   languageName: node
   linkType: hard
 
@@ -3078,24 +3078,24 @@ __metadata:
   linkType: hard
 
 "algoliasearch@npm:^5.14.2":
-  version: 5.67.0
-  resolution: "algoliasearch@npm:5.67.0"
+  version: 5.68.0
+  resolution: "algoliasearch@npm:5.68.0"
   dependencies:
-    "@algolia/abtesting": "npm:1.33.0"
-    "@algolia/client-abtesting": "npm:5.67.0"
-    "@algolia/client-analytics": "npm:5.67.0"
-    "@algolia/client-common": "npm:5.67.0"
-    "@algolia/client-insights": "npm:5.67.0"
-    "@algolia/client-personalization": "npm:5.67.0"
-    "@algolia/client-query-suggestions": "npm:5.67.0"
-    "@algolia/client-search": "npm:5.67.0"
-    "@algolia/ingestion": "npm:1.67.0"
-    "@algolia/monitoring": "npm:1.67.0"
-    "@algolia/recommend": "npm:5.67.0"
-    "@algolia/requester-browser-xhr": "npm:5.67.0"
-    "@algolia/requester-fetch": "npm:5.67.0"
-    "@algolia/requester-node-http": "npm:5.67.0"
-  checksum: 10c0/4112fc2629da7a39e87ba7481518e734220e1c3dfc52ea3ac71664af52e1ce47b2ab4cdfcfdb35e57cefaf26c6d494d572a24b43c52c9b9d0a52d2f0e459fa7b
+    "@algolia/abtesting": "npm:1.34.0"
+    "@algolia/client-abtesting": "npm:5.68.0"
+    "@algolia/client-analytics": "npm:5.68.0"
+    "@algolia/client-common": "npm:5.68.0"
+    "@algolia/client-insights": "npm:5.68.0"
+    "@algolia/client-personalization": "npm:5.68.0"
+    "@algolia/client-query-suggestions": "npm:5.68.0"
+    "@algolia/client-search": "npm:5.68.0"
+    "@algolia/ingestion": "npm:1.68.0"
+    "@algolia/monitoring": "npm:1.68.0"
+    "@algolia/recommend": "npm:5.68.0"
+    "@algolia/requester-browser-xhr": "npm:5.68.0"
+    "@algolia/requester-fetch": "npm:5.68.0"
+    "@algolia/requester-node-http": "npm:5.68.0"
+  checksum: 10c0/e629566dfa235c177f05a59c3292ea4979ab5a2867d7270c09bf837f834f942fc1cc83e6e25518ee16f5727e944d7ea4364ff4703b15e98e674fb8a152f2fd20
   languageName: node
   linkType: hard
 
@@ -3242,11 +3242,11 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.8":
-  version: 5.1.4
-  resolution: "brace-expansion@npm:5.1.4"
+  version: 5.1.5
+  resolution: "brace-expansion@npm:5.1.5"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10c0/6ee4d862ff25029b3d8955a1add3644a25e70832167e4ec92cbcdf2990491fa37ed5f352cdaaaee8ff26437552196d54a211e43125aa6197aa6ab4b185b3c2f7
+  checksum: 10c0/7ac95d9976c45eefe314b8ccd62ccadbbe1d4ba03aaf0908e0194274357cd80f3a6d40f293af810b8dc1584c8bfda973139db4e45c2826775d7a1915a4d7380a
   languageName: node
   linkType: hard
 
@@ -3325,9 +3325,9 @@ __metadata:
   linkType: hard
 
 "caniuse-lite@npm:^1.0.30001826":
-  version: 1.0.30001833
-  resolution: "caniuse-lite@npm:1.0.30001833"
-  checksum: 10c0/760741827b5332fd679e1ccf71c59dcb627b9b3da80d84a26cffd1d033d0e894eb63346ab1aa965fa8dfe80db5007e56b20b7627bad108ce1c4c3dbcccf4c258
+  version: 1.0.30001834
+  resolution: "caniuse-lite@npm:1.0.30001834"
+  checksum: 10c0/d31cec9464c46efc25b070143b1436cc842a6b80e2f6e5785177b911d007f42d847df07c2015e3019432c61ad6429e965a79a1c078740b7044df90bf76d52cbb
   languageName: node
   linkType: hard
 
@@ -4204,9 +4204,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.486":
-  version: 1.5.506
-  resolution: "electron-to-chromium@npm:1.5.506"
-  checksum: 10c0/a23c7070184aabef49cb1e1266b07b006501d993a279ff0ccb47cccf76320472e109451604bf40aafc9b768eae08d2ca3e45fa61a5032c80f32c4688f159bbfd
+  version: 1.5.508
+  resolution: "electron-to-chromium@npm:1.5.508"
+  checksum: 10c0/a6b61b4d9945e2bdf7e3596b999432d15a69dbcaba8d67ff96106d070550edade927ddc56f6e71f083f8be368dc312a772b40b33edbd05f72949acc011ef958a
   languageName: node
   linkType: hard
 
@@ -5182,9 +5182,9 @@ __metadata:
   linkType: hard
 
 "ignore@npm:^7.0.5":
-  version: 7.0.17
-  resolution: "ignore@npm:7.0.17"
-  checksum: 10c0/f2388933dac1c50c95c9b592b478c3c0204f9bfab7f481bb5dbd953f77ce3d22be2483b82e76c784cfed34735d8a362533e4eeaa9e08cdf1bc998ac75bfcdf2e
+  version: 7.0.18
+  resolution: "ignore@npm:7.0.18"
+  checksum: 10c0/7aaf2c46f9cc1f5324025e649dddb523c831ed7b0d24c7559b46e6c44cd950b411d362d443cdc6834987bb0a6574ef44c4bee23b587d55b698cbc69ea37dcfb7
   languageName: node
   linkType: hard
 
@@ -6326,35 +6326,35 @@ __metadata:
   linkType: hard
 
 "rollup@npm:^4.20.0":
-  version: 4.71.0
-  resolution: "rollup@npm:4.71.0"
+  version: 4.71.1
+  resolution: "rollup@npm:4.71.1"
   dependencies:
-    "@rollup/rollup-android-arm-eabi": "npm:4.71.0"
-    "@rollup/rollup-android-arm64": "npm:4.71.0"
-    "@rollup/rollup-android-x64": "npm:4.71.0"
-    "@rollup/rollup-darwin-arm64": "npm:4.71.0"
-    "@rollup/rollup-darwin-x64": "npm:4.71.0"
-    "@rollup/rollup-freebsd-arm64": "npm:4.71.0"
-    "@rollup/rollup-freebsd-x64": "npm:4.71.0"
-    "@rollup/rollup-linux-arm-gnueabihf": "npm:4.71.0"
-    "@rollup/rollup-linux-arm-musleabihf": "npm:4.71.0"
-    "@rollup/rollup-linux-arm64-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-arm64-musl": "npm:4.71.0"
-    "@rollup/rollup-linux-loong64-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-loong64-musl": "npm:4.71.0"
-    "@rollup/rollup-linux-ppc64-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-ppc64-musl": "npm:4.71.0"
-    "@rollup/rollup-linux-riscv64-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-riscv64-musl": "npm:4.71.0"
-    "@rollup/rollup-linux-s390x-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-x64-gnu": "npm:4.71.0"
-    "@rollup/rollup-linux-x64-musl": "npm:4.71.0"
-    "@rollup/rollup-openbsd-x64": "npm:4.71.0"
-    "@rollup/rollup-openharmony-arm64": "npm:4.71.0"
-    "@rollup/rollup-win32-arm64-msvc": "npm:4.71.0"
-    "@rollup/rollup-win32-ia32-msvc": "npm:4.71.0"
-    "@rollup/rollup-win32-x64-gnu": "npm:4.71.0"
-    "@rollup/rollup-win32-x64-msvc": "npm:4.71.0"
+    "@rollup/rollup-android-arm-eabi": "npm:4.71.1"
+    "@rollup/rollup-android-arm64": "npm:4.71.1"
+    "@rollup/rollup-android-x64": "npm:4.71.1"
+    "@rollup/rollup-darwin-arm64": "npm:4.71.1"
+    "@rollup/rollup-darwin-x64": "npm:4.71.1"
+    "@rollup/rollup-freebsd-arm64": "npm:4.71.1"
+    "@rollup/rollup-freebsd-x64": "npm:4.71.1"
+    "@rollup/rollup-linux-arm-gnueabihf": "npm:4.71.1"
+    "@rollup/rollup-linux-arm-musleabihf": "npm:4.71.1"
+    "@rollup/rollup-linux-arm64-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-arm64-musl": "npm:4.71.1"
+    "@rollup/rollup-linux-loong64-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-loong64-musl": "npm:4.71.1"
+    "@rollup/rollup-linux-ppc64-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-ppc64-musl": "npm:4.71.1"
+    "@rollup/rollup-linux-riscv64-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-riscv64-musl": "npm:4.71.1"
+    "@rollup/rollup-linux-s390x-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-x64-gnu": "npm:4.71.1"
+    "@rollup/rollup-linux-x64-musl": "npm:4.71.1"
+    "@rollup/rollup-openbsd-x64": "npm:4.71.1"
+    "@rollup/rollup-openharmony-arm64": "npm:4.71.1"
+    "@rollup/rollup-win32-arm64-msvc": "npm:4.71.1"
+    "@rollup/rollup-win32-ia32-msvc": "npm:4.71.1"
+    "@rollup/rollup-win32-x64-gnu": "npm:4.71.1"
+    "@rollup/rollup-win32-x64-msvc": "npm:4.71.1"
     "@types/estree": "npm:^1.0.11"
     fsevents: "npm:~2.3.2"
   dependenciesMeta:
@@ -6414,7 +6414,7 @@ __metadata:
       optional: true
   bin:
     rollup: dist/bin/rollup
-  checksum: 10c0/24804500c9c55da5ab235e2fe3aef353e9ca2c7869f0f1dee8b611662cc6b468fa9ba270e70ecd0715043070b20fd46b3255f7c0be1042d4283490924ba41821
+  checksum: 10c0/582cfea8e7ad02de60eed3fe4df1a3482aa52801318d7b5c797d3f1da9c10c8e62975c368f582d0b8947c98c1967347276efca7642dc3572a9991eadf769755c
   languageName: node
   linkType: hard
 
@@ -6684,9 +6684,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.1.8
-  resolution: "tar@npm:8.1.8"
-  checksum: 10c0/e32426b6256d49d1247b6c0c9b641252d475281a4cbde9e9addba5049c18336747b7bbf2a30a17672f7247557584f8ba2599b14463aa9eaaab402930a1a038d5
+  version: 8.1.9
+  resolution: "tar@npm:8.1.9"
+  checksum: 10c0/93e9b51c1bf6ad6ab62b230a5684b173b018f5f89f17d2bc9859871145b0e1e2bc41a326be3e71777e91de490fe95507e70876cd18bfa983e622852312e193f3
   languageName: node
   linkType: hard
 
