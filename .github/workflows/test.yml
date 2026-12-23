@@ -69,5 +69,36 @@ jobs:
     if: always()
     needs: [test, commit-check]
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
     steps:
-      - run: test "${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}" = false
+      # A job that no runner could be acquired for ("The job was not acquired by Runner")
+      # is neither `failure` nor `cancelled` in `needs`, so only `success` is accepted, and
+      # the conclusions of the jobs in `needs` are read from this run as well. The jobs that
+      # are not in `needs` are not read: lines-check may still be running.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NEEDS: ${{ toJSON(needs) }}
+          # The jobs that may be skipped now: one line per job with an `if:`, which negates it
+          MAY_SKIP: >-
+            ${{ github.event_name != 'pull_request' && 'commit-check' || '' }}
+        run: |
+          jobs=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | {name, conclusion}')
+          unfinished=$(jq -rs --argjson needs "$NEEDS" '
+            . as $jobs
+            | $needs | to_entries[] | .key as $id | .value.result as $result
+            | any(env.MAY_SKIP | splits(" +"); . == $id) as $may_skip
+            # The name is `id`, `id (...)` for a matrix, and `id / ...` for a reusable workflow
+            | [$jobs[] | select(.name == $id or (.name | startswith($id + " (") or startswith($id + " / ")))]
+            | if length == 0 then [{name: $id, conclusion: "not found in this run"}] else . end
+            | . + [{name: "needs.\($id).result", conclusion: $result}]
+            | .[]
+            | select(.conclusion != "success")
+            # A reusable workflow decides by itself which of its jobs are skipped
+            | select((.conclusion == "skipped" and ($may_skip or (.name | startswith($id + " / ")))) | not)
+            | "\(.name): \(.conclusion)"
+          ' <<< "$jobs")
+          if [ -n "$unfinished" ]; then
+            echo "$unfinished"
+            exit 1
+          fi
