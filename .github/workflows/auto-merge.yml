@@ -1,0 +1,43 @@
+name: Auto-merge
+
+# Rules 14 and 21: a pull request that people approved merges by itself, as the Release App.
+# workflow_run runs this file and the code of the default branch, dev, so the key stays out
+# of reach of the pull request. The number comes from a run of the pull request's own
+# workflow file: the command reads the approvals from the API.
+on:
+  workflow_run:
+    workflows: [Approval]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  auto-merge:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment: release-pr
+    steps:
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        id: app
+        with:
+          client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          # The App can do more, for release-pr.yml.
+          permission-checks: read
+          permission-contents: write
+          permission-pull-requests: write
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: package.json
+      - run: npm install --global corepack@0.37.0
+      - run: corepack enable
+      - run: yarn install --immutable
+      - run: yarn release-automation auto-merge --pr "$PR"
+        env:
+          PR: ${{ github.event.workflow_run.display_title }}
+          RELEASE_APP_TOKEN: ${{ steps.app.outputs.token }}
+          RELEASE_APP_SLUG: ${{ vars.RELEASE_APP_SLUG }}

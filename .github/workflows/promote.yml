@@ -80,14 +80,9 @@ jobs:
           {
             echo "Brings the head of dev (\`${sha:0:7}\`) to main: $files changed files."
             echo
-            echo "Merging this pull request publishes the site. It comes from the branch \`$branch\`, which does not move, so the approvals stay valid while dev changes."
+            echo "Merging this pull request publishes the site. It comes from the branch \`$branch\`, which does not move, so the approvals stay valid while dev changes. It merges by itself once two people approved it."
           } > body.md
           url=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "Promote dev to main (${sha:0:7})" --label release --body-file body.md)
           echo "opened $url" >> "$GITHUB_STEP_SUMMARY"
-          # GitHub's auto-merge only waits for the required reviews and checks. It refuses a pull request that
-          # needs none ("clean status"), so the job fails and nothing is merged without them. `gh pr merge --auto`
-          # merges such a pull request at once, so it is not used.
-          node_id=$(gh pr view "$url" --repo "$GITHUB_REPOSITORY" --json id --jq .id)
-          # $id below is a GraphQL variable, not a shell expansion.
-          # shellcheck disable=SC2016
-          gh api graphql -f id="$node_id" -f query='mutation($id: ID!) { enablePullRequestAutoMerge(input: {pullRequestId: $id, mergeMethod: MERGE}) { pullRequest { number } } }' > /dev/null
+          # Auto-merge stays off here. main asks the same number of approvals of every pull request, and a
+          # documentation pull request takes one; auto-merge.yml enables it once two people approved this one.
