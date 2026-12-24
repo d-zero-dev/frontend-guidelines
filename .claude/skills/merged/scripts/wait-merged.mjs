@@ -4,21 +4,26 @@
  * Wait until a pull request is merged, following it through the merge queue.
  *
  * Usage:
- *   node .claude/skills/merged/scripts/wait-merged.mjs <pr-number-or-url>
+ *   node .claude/skills/merged/scripts/wait-merged.mjs <pr-number-or-url> [--wait-for-queue]
  *
  * The script waits 30 seconds, then reads the PR every 30 seconds and prints
- * a line whenever what it sees changes. It ends with one of these exit codes:
+ * a line whenever what it sees changes. With `--wait-for-queue` it looks at
+ * once and first waits, for up to 12 hours, until somebody presses the merge
+ * button: until the PR is in the merge queue, set to merge automatically, or
+ * merged. From then on it does the same as without the option. It ends with
+ * one of these exit codes:
  *
  * - 0: merged. The last line is `PR #<n>: merged into <base> at <time> JST`
- * - 1: an error (a bad argument, a failed `gh` call). The last line starts
- *   with `error:`
+ * - 1: an error (a bad argument, a first look that fails, or 10 looks in a
+ *   row that fail). The last line starts with `error:`
  * - 2: closed without a merge
  * - 3: open, but neither in the merge queue nor set to merge automatically:
  *   the queue removed it (its checks on the merge result failed, or the
  *   merge result conflicts), or it was never queued. Seen on two looks
  *   10 seconds apart, because the queue entry can disappear just before the
  *   PR turns merged
- * - 4: still waiting after 60 minutes
+ * - 4: still waiting after 60 minutes, or, with `--wait-for-queue`, not
+ *   queued after 12 hours. The last line tells which
  *
  * Run it in the background and wait for the exit: polling it from the
  * conversation would fill the context with identical status lines.
@@ -32,6 +37,15 @@
  * WHY an open PR with auto-merge set counts as waiting: on a branch without
  * a merge queue, `gh pr merge --auto` merges the PR when its checks pass,
  * without ever putting it in a queue.
+ *
+ * WHY one run waits for the button and then for the merge: the permission
+ * that a skill gives to run this script ends when the user sends a message.
+ * A second start after the button could stop at a permission prompt while the
+ * user looks at the browser.
+ *
+ * WHY a failed look is not an error at once: in 12 hours the machine sleeps
+ * and the network goes away for a while. The first look must succeed, because
+ * a wrong PR number fails there and waiting does not fix it.
  */
 
 import { execFileSync } from 'node:child_process';
@@ -40,6 +54,9 @@ const FIRST_LOOK_MS = 30_000;
 const INTERVAL_MS = 30_000;
 const RECHECK_MS = 10_000;
 const TIMEOUT_MS = 60 * 60_000;
+const QUEUE_TIMEOUT_MS = 12 * 60 * 60_000;
+const MAX_FAILED_LOOKS = 10;
+const WAIT_FOR_QUEUE = '--wait-for-queue';
 
 const QUERY = `query($owner: String!, $name: String!, $number: Int!) {
   repository(owner: $owner, name: $name) {
@@ -66,12 +83,13 @@ function print(line) {
 const args = process.argv.slice(2);
 
 try {
-	if (args.length !== 1) {
+	const [prArg, ...rest] = args.filter((arg) => arg !== WAIT_FOR_QUEUE);
+	if (prArg === undefined || rest.length > 0) {
 		throw new Error(
-			'usage: wait-merged.mjs <pr-number-or-url> (no other arguments are accepted)',
+			`usage: wait-merged.mjs <pr-number-or-url> [${WAIT_FOR_QUEUE}] (no other arguments are accepted)`,
 		);
 	}
-	process.exitCode = await wait(prNumberOf(args[0]));
+	process.exitCode = await wait(prNumberOf(prArg), args.includes(WAIT_FOR_QUEUE));
 } catch (error) {
 	print(`error: ${error instanceof Error ? error.message : String(error)}`);
 	process.exitCode = 1;
@@ -79,17 +97,39 @@ try {
 
 /**
  * @param {string} prNumber
+ * @param {boolean} waitForQueue
  * @returns {Promise<number>} the exit code
  */
-async function wait(prNumber) {
+async function wait(prNumber, waitForQueue) {
 	const repo = JSON.parse(gh(['repo', 'view', '--json', 'owner,name']));
-	const startedAt = Date.now();
-	print(`PR #${prNumber}: first look in ${FIRST_LOOK_MS / 1000} seconds`);
-	await sleep(FIRST_LOOK_MS);
+	let queued = !waitForQueue;
+	let startedAt = Date.now();
+	if (waitForQueue) {
+		print(
+			`PR #${prNumber}: waiting until it is in the merge queue or set to merge automatically`,
+		);
+	} else {
+		print(`PR #${prNumber}: first look in ${FIRST_LOOK_MS / 1000} seconds`);
+		await sleep(FIRST_LOOK_MS);
+	}
 	let previous = '';
 	let sawNothing = false;
+	let looked = false;
+	let failedLooks = 0;
 	for (;;) {
-		const pr = fetchPr(repo.owner.login, repo.name, prNumber);
+		let pr;
+		try {
+			pr = fetchPr(repo.owner.login, repo.name, prNumber);
+		} catch (error) {
+			failedLooks++;
+			if (!looked || failedLooks >= MAX_FAILED_LOOKS) {
+				throw error;
+			}
+			await sleep(INTERVAL_MS);
+			continue;
+		}
+		looked = true;
+		failedLooks = 0;
 		if (pr.state === 'MERGED') {
 			print(`PR #${prNumber}: merged into ${pr.baseRefName} at ${jst(pr.mergedAt)}`);
 			return 0;
@@ -99,6 +139,20 @@ async function wait(prNumber) {
 			return 2;
 		}
 		const now = describe(pr);
+		if (!queued) {
+			if (now === null) {
+				if (Date.now() - startedAt >= QUEUE_TIMEOUT_MS) {
+					print(
+						`PR #${prNumber}: not queued after ${QUEUE_TIMEOUT_MS / 3_600_000} hours`,
+					);
+					return 4;
+				}
+				await sleep(INTERVAL_MS);
+				continue;
+			}
+			queued = true;
+			startedAt = Date.now();
+		}
 		// When the queue merges the PR, the queue entry can disappear before the
 		// state turns MERGED, so one look that sees nothing is not enough
 		if (now === null && !sawNothing) {
