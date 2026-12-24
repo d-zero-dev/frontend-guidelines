@@ -34,6 +34,6 @@ description: プルリクエストの作成とプッシュ（プリフライト�
    - チェックが途中で失敗した場合は完了を待たずに修正作業に戻る。
    - 全チェックが通ったら、`gh pr view <number> --json mergeable,mergeStateStatus`で再度`CONFLICTING`/`DIRTY`になっていないか確認する（CI 実行中に base が進んで新たにコンフリクトが発生している可能性があるため）。
    - `CONFLICTING`ならステップ 7 の対処に戻る。問題なければ`gh pr view <number> --web`でブラウザを開き、マージ可能であることをユーザーに報告してマージを促す。
-   - **merge queue**: base が`dev`なら merge queue に入れる。キューの CI が落ちたら PR はキューから外れる。base が`main`の本文の PR にはキューが無く、承認 2 人と CI（`release-pr-verified`を含む）の後にマージする。ユーザーが GitHub の「Merge when ready」を押すか、`! gh pr merge <number> --auto`を実行する。キューは PR のマージ結果で CI をもう一度回すので、外れたら原因を直して入れ直す。
+   - **merge queue**: base が`dev`なら merge queue に入れる。キューの CI が落ちたら PR はキューから外れる。base が`main`の本文の PR にはキューが無く、承認 1 人と CI（`release-pr-verified`を含む）の後にマージする。ユーザーが GitHub の「Merge when ready」を押すか、`! gh pr merge <number> --auto`を実行する。キューは PR のマージ結果で CI をもう一度回すので、外れたら原因を直して入れ直す。
    - **merge queue**: base が`dev`か次メジャー系列（`v<番号>`）なら merge queue に入れる。キューの CI が落ちたら PR はキューから外れる。旧系列にはキューが無い。ユーザーが GitHub の「Merge when ready」を押すか、`! gh pr merge <number> --auto`を実行する。キューは PR のマージ結果で CI をもう一度回すので、外れたら原因を直して入れ直す。
 9. **ユーザーから「マージした」と聞いたら**: Skill ツールで`merged`スキルを PR 番号付きで起動する。マージ後の手順（マージを待つ、完了コメント、linked issue への報告、デフォルトブランチ以外へのマージで閉じなかった issue のクローズ）はすべてそちらにある。CI 待ちの間ずっと持ち回るのではなく、実行する瞬間に読むため。

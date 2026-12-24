@@ -29,8 +29,8 @@ D-ZERO 株式会社のフロントエンド開発ガイドラインを公開す�
 
 サイトは、`main` への push のたびに GitHub Pages へ公開される（`.github/workflows/pages.yml`）。バージョン・タグ・変更履歴は使わない。`main` に入る経路は2つだけ。
 
-- **昇格 PR**：依存・設定・テーマの変更は、`dev` に PR を送る（Renovate の PR は、承認と CI の後に自動でマージされる）。毎週月曜（`.github/workflows/promote.yml`、手動起動もできる）、`dev` が `main` より先なら、`dev` から `main` への PR が自動で作られる。承認2人と CI の後にマージすると公開される
-- **本文の PR**：Markdown、`src/public/` の画像（`svg` を除く）、`skills/` の Markdown、`README.md`、サイドバーの設定（`src/.vitepress/config.js`）だけを変える PR は、`main` に直接送れる。承認2人と CI の後にマージすると、すぐに公開される。範囲の外のファイルを含む PR は、`release-pr-verified` が失敗する（`.github/workflows/verify-release-pr.yml`）。その変更は `dev` に送る
+- **昇格 PR**：依存・設定・テーマの変更は、`dev` に PR を送る（Renovate の PR は、承認と CI の後に自動でマージされる）。毎週月曜（`.github/workflows/promote.yml`、手動起動もできる）、`dev` が `main` より先なら、`dev` から `main` への PR が自動で作られる。2人が承認すると、CI の後に自動でマージされて公開される。GitHub の設定上は1人の承認でも手動でマージできるが、2人そろうまでマージしない
+- **本文の PR**：Markdown、`src/public/` の画像（`svg` を除く）、`skills/` の Markdown、`README.md`、サイドバーの設定（`src/.vitepress/config.js`）だけを変える PR は、`main` に直接送れる。1人が承認すると、CI の後に自動でマージされ、すぐに公開される。範囲の外のファイルを含む PR は、`release-pr-verified` が失敗する（`.github/workflows/verify-release-pr.yml`）。その変更は `dev` に送る
 
 `main` が更新されると、`dev` に反映される（`.github/workflows/sync-dev.yml`）。本文の PR を `main` に送るときは、`dev` から切ったブランチではなく、`main` から切る。
 
