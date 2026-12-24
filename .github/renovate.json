@@ -19,7 +19,7 @@
 	"osvVulnerabilityAlerts": true,
 	"vulnerabilityAlerts": {
 		"enabled": true,
-		"minimumReleaseAge": null,
+		"minimumReleaseAge": "3 days",
 		"labels": ["security"]
 	},
 	"labels": ["Dependencies", "Renovate"],
