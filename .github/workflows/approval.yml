@@ -1,0 +1,22 @@
+name: Approval
+
+# Rules 14 and 21: starts auto-merge.yml when a person approves a pull request, or when a
+# draft that may be approved already becomes ready. This runs the workflow file of the pull
+# request, so it gets no permission and no secret, and hands over nothing but the number,
+# in the name of the run.
+run-name: ${{ github.event.pull_request.number }}
+
+on:
+  pull_request_review:
+    types: [submitted]
+  pull_request:
+    types: [ready_for_review]
+
+permissions: {}
+
+jobs:
+  approval:
+    if: github.event_name == 'pull_request' || (github.event.review.state == 'approved' && github.event.review.user.type == 'User')
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
