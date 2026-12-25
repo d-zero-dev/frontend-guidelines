@@ -1,19 +1,16 @@
 name: Full CI
 
-# The Full CI (rule 32): the wide checks a Release PR and the Nightly pass.
-# Required check on main: full-ci-ok. It runs only on a Release PR (the release label) and on the Nightly.
+# The Full CI (rule 32): the wide checks a Promotion PR and the Nightly pass. A documentation
+# pull request into main skips them, and full-ci-ok passes.
+# A Promotion PR is told by its promote/ branch, not by the release label. The label is added
+# after the pull request is opened, so `labeled` would start a second run of the same commit,
+# and the first run could miss the label and pass full-ci-ok before anything is checked.
+# Required check on main: full-ci-ok.
 on:
   workflow_dispatch:
   pull_request:
     branches: [main]
-    types: [opened, synchronize, reopened, labeled]
-
-# A pull request that is opened and labeled at once starts this workflow twice. The first run is not
-# cancelled: a cancelled run leaves a failed full-ci-ok on the same commit, and the required check
-# would block the merge.
-concurrency:
-  group: full-ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: false
+    types: [opened, synchronize, reopened]
 
 permissions:
   contents: read
@@ -21,7 +18,7 @@ permissions:
 
 jobs:
   full:
-    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'release')
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'promote/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
