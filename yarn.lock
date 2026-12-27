@@ -226,7 +226,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^7.29.12":
+"@babel/parser@npm:^7.29.12, @babel/parser@npm:^7.29.9":
   version: 7.29.21
   resolution: "@babel/parser@npm:7.29.21"
   dependencies:
@@ -948,7 +948,7 @@ __metadata:
     "@d-zero/lint-staged-config": "npm:5.1.5"
     "@d-zero/prettier-config": "npm:5.1.5"
     "@d-zero/release-automation": "npm:0.2.1"
-    "@d-zero/textlint-config": "npm:5.1.4"
+    "@d-zero/textlint-config": "npm:5.1.5"
     "@d-zero/tsconfig": "npm:2.0.1"
     husky: "npm:9.1.7"
     mermaid: "npm:12.4.1"
@@ -992,16 +992,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/textlint-config@npm:5.1.4":
-  version: 5.1.4
-  resolution: "@d-zero/textlint-config@npm:5.1.4"
+"@d-zero/textlint-config@npm:5.1.5":
+  version: 5.1.5
+  resolution: "@d-zero/textlint-config@npm:5.1.5"
   dependencies:
-    textlint: "npm:16.1.3"
+    textlint: "npm:16.2.0"
     textlint-plugin-html: "npm:1.0.1"
     textlint-rule-preset-ja-spacing: "npm:3.1.0"
     textlint-rule-preset-japanese: "npm:10.1.0"
     textlint-rule-preset-jtf-style: "npm:3.1.0"
-  checksum: 10c0/86a156bd870be7d13a6573784e86ead7e5057d1c8dc9e536d188ed58611ed193c1b7d3ae563e4be487da86847463d96a6c73bd9e48019c808f392bb45a6a0ae1
+    textlint-rule-prh: "npm:6.1.1"
+  checksum: 10c0/4960f93935d51b47ca06cfef44e965ea5d921834da93918ad4196068fcec57d15bed2b4889fa3fe5b1a569cd2deaf103aefff2670429fdae67df79fb02b3547e
   languageName: node
   linkType: hard
 
@@ -1825,10 +1826,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@textlint/ast-node-types@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/ast-node-types@npm:16.1.3"
-  checksum: 10c0/5cdc8535b07c34ec0e4234655d93536fe020bae41ddd12c35a72e69974b46acbf154db9bca3678e957c345f7d6b2b9eade7a8a0c47d5236e02e57d01e35f163a
+"@textlint/ast-node-types@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/ast-node-types@npm:16.2.0"
+  checksum: 10c0/5bcd34b57eedbaed122fbe864296421519729fd4c6e025197bb67543381a16f7d24344d4efd6848cda860923dced4ac7a257b1e1111bf0507811470231a18459
   languageName: node
   linkType: hard
 
@@ -1853,102 +1854,102 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@textlint/ast-tester@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/ast-tester@npm:16.1.3"
+"@textlint/ast-tester@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/ast-tester@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
+    "@textlint/ast-node-types": "npm:16.2.0"
     debug: "npm:^4.4.3"
-  checksum: 10c0/2402fb08afdc5577d112497537871c61987b617277b03fc1203d1837080920fbcc6f9c94646a2701e3de4facde55e95697d26eebc9513b994c0feaf4a9c2c2cc
+  checksum: 10c0/3b66a1ad3d8391bdb3202a82c03a92d86ffbd106d9f43954513b4f322633a229209ed4ec4be4ecd157f4c80a9cf7c2756ae836a3b13b298c253d9f7ef29e01bd
   languageName: node
   linkType: hard
 
-"@textlint/ast-traverse@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/ast-traverse@npm:16.1.3"
+"@textlint/ast-traverse@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/ast-traverse@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
-  checksum: 10c0/3cf1d81853e27e2b461066195a62268e0b9ab5e3ec6f0dec33f5490bbfde73b62002362e27fd644e2cd95226c722d6a0c0ba0ea117bcfbf25f74bf1c17d0ff52
+    "@textlint/ast-node-types": "npm:16.2.0"
+  checksum: 10c0/2613beaf83479041460f6c912a7955311c60a9940e5a8cb1eabcce5262433b4dd1f6d31ea1754c31744dbe82c8f48eb89edcd109a58b58406b7f4b3e432e77e9
   languageName: node
   linkType: hard
 
-"@textlint/config-loader@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/config-loader@npm:16.1.3"
+"@textlint/config-loader@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/config-loader@npm:16.2.0"
   dependencies:
-    "@textlint/kernel": "npm:16.1.3"
-    "@textlint/module-interop": "npm:16.1.3"
-    "@textlint/resolver": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
-    "@textlint/utils": "npm:16.1.3"
+    "@textlint/kernel": "npm:16.2.0"
+    "@textlint/module-interop": "npm:16.2.0"
+    "@textlint/resolver": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
+    "@textlint/utils": "npm:16.2.0"
     rc-config-loader: "npm:^4.2.0"
-  checksum: 10c0/d9bed72ffe1c6c75fab95969506f9a2f8ecf8a8815445e2afcf2681124b4737d0b61b2bf95839face2f805b278dbaa3d84e9601cb19a798e174eb2ffae9c45e3
+  checksum: 10c0/ede1c943818300f3c7de509f69dfba54d2f77f980c962ba6760e276043ae3bac67107660da6371d5aaf0d75db9bd33133a2ac241128d2512165ceb075e2247b3
   languageName: node
   linkType: hard
 
-"@textlint/feature-flag@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/feature-flag@npm:16.1.3"
-  checksum: 10c0/1852d849dccc99b9ad215fbec72d651e3040ef849bde2f55468f0a89c8b8cb2188b872b8f698b7ace5b86d39f4a08dd24631776e005e9bef51da6db7468671dc
+"@textlint/feature-flag@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/feature-flag@npm:16.2.0"
+  checksum: 10c0/c5743677b6f731ec553ca85d14e0e7f833276ad905f97586cc3bf6b8d29eeafbc64a07561fbf5dd57f84d233e782f5fec46dc8b483773fbdb1dcbdff916eacb1
   languageName: node
   linkType: hard
 
-"@textlint/fixer-formatter@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/fixer-formatter@npm:16.1.3"
+"@textlint/fixer-formatter@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/fixer-formatter@npm:16.2.0"
   dependencies:
-    "@textlint/module-interop": "npm:16.1.3"
-    "@textlint/resolver": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
+    "@textlint/module-interop": "npm:16.2.0"
+    "@textlint/resolver": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
     debug: "npm:^4.4.3"
     diff: "npm:^8.0.4"
-  checksum: 10c0/04e2a52da2f89060b395d9e77e0fd24cdcb22e9cf179d8817b26f206be78136a155f3872b5b6832c3f597064229e25885682d4d0e77c08b1b9a09a2d812db7af
+  checksum: 10c0/8370d4ccdda75812a63c5fc15137a66f94d09d8010f8c72c8e8ed81deaf242aa85231a02d19896169178336e2d8233f795b401e61ed7180aa9885eb8d6824bc8
   languageName: node
   linkType: hard
 
-"@textlint/kernel@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/kernel@npm:16.1.3"
+"@textlint/kernel@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/kernel@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
-    "@textlint/ast-tester": "npm:16.1.3"
-    "@textlint/ast-traverse": "npm:16.1.3"
-    "@textlint/feature-flag": "npm:16.1.3"
-    "@textlint/source-code-fixer": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
-    "@textlint/utils": "npm:16.1.3"
+    "@textlint/ast-node-types": "npm:16.2.0"
+    "@textlint/ast-tester": "npm:16.2.0"
+    "@textlint/ast-traverse": "npm:16.2.0"
+    "@textlint/feature-flag": "npm:16.2.0"
+    "@textlint/source-code-fixer": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
+    "@textlint/utils": "npm:16.2.0"
     debug: "npm:^4.4.3"
     fast-equals: "npm:^4.0.3"
-  checksum: 10c0/3a0601ee53ff5e781db0b054775b31be1d85ecffa66cdca14873d395ab037d8cf9239981bb1ef21aa04d2f9b30288d77d41998d273ba5222d040c18adb86f0b3
+  checksum: 10c0/bc27e2fe6baf56d3ae82bfe47727a7b902a15a81b9e79d63c7f5e5ecd190be80641566354c3a13788fcdbaae91f2df2cf138699cf4c0a61ae5ec0a661bd228ad
   languageName: node
   linkType: hard
 
-"@textlint/linter-formatter@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/linter-formatter@npm:16.1.3"
+"@textlint/linter-formatter@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/linter-formatter@npm:16.2.0"
   dependencies:
-    "@textlint/module-interop": "npm:16.1.3"
-    "@textlint/resolver": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
+    "@textlint/module-interop": "npm:16.2.0"
+    "@textlint/resolver": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
     debug: "npm:^4.4.3"
     js-yaml: "npm:^5.5.0"
-  checksum: 10c0/77482f7f23aefb8a3bc0d2da281220ec5c907660e93b84877868ea6f757d3f1265f8f346c4fbbd97bea608753547fc6eb2d24d7ea63e26585db1e0405f325b55
+  checksum: 10c0/519135b8a03025188fa9687f43a76f51bdf0e283ce27397ba82918473274d786fd71625e5805b88452c0a211c6f88b29a4e3c9dc3e2cec7ef5acbd33f47442fd
   languageName: node
   linkType: hard
 
-"@textlint/markdown-to-ast@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/markdown-to-ast@npm:16.1.3"
+"@textlint/markdown-to-ast@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/markdown-to-ast@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
-  checksum: 10c0/327505e3ac39ab5412c203f4e58ae6b1609a8e8db9e0ebba32559a9ebfd1dc2c9be83d142dfb22892c76ff14afc705242182cea79afea4dbfb701976e680194c
+    "@textlint/ast-node-types": "npm:16.2.0"
+  checksum: 10c0/aae272783a4cdb0743887fdb0ba65556660dbb38bd9fa325cb015df318205c8eac2286099afb984b90cbc2f4b23ff12378fc92deb81552e17cf2323b8a7ab4b0
   languageName: node
   linkType: hard
 
-"@textlint/module-interop@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/module-interop@npm:16.1.3"
-  checksum: 10c0/f8fee03abf52b05d468d3b7af3a7988e3a467a4f14599262afcde87bba2dfceed191668f1c3f6b6aab8f23b33308db7cb5582de43ed42ecd8887262ffed581ec
+"@textlint/module-interop@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/module-interop@npm:16.2.0"
+  checksum: 10c0/6aa148fb7b27e0c490dcb1b67cb6eb13032cfc8e64cbe4e6f71af1db550a4b156982deefa45fa146ccedd335c9c3b4ca90246e09cffa07031d28ea2772035af5
   languageName: node
   linkType: hard
 
@@ -1966,65 +1967,65 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@textlint/resolver@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/resolver@npm:16.1.3"
-  checksum: 10c0/e5843a2a6b88b522616ade13dd09e1a614ea328f59128ae3e305c38d3eb7322248dc8c5fa9f550b57dd1cdd678b8db5111086f9ae4c8117d62e450d3dd63c2d5
+"@textlint/resolver@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/resolver@npm:16.2.0"
+  checksum: 10c0/10b698062f2f18d2e13c875a74753b2309ef5eca77ca3f6d4f2f087e974e424246bbbd9cc48722284eb81e254124481a853c0204a63524d3ee72f55dd42a3d4b
   languageName: node
   linkType: hard
 
-"@textlint/source-code-fixer@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/source-code-fixer@npm:16.1.3"
+"@textlint/source-code-fixer@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/source-code-fixer@npm:16.2.0"
   dependencies:
-    "@textlint/types": "npm:16.1.3"
+    "@textlint/types": "npm:16.2.0"
     debug: "npm:^4.4.3"
-  checksum: 10c0/303763574d6a2db90d16c43c27c82f6c4f9fb512464eef7cb3a9efb119b2a6daa4a05d11596c43ba0d6456dab678b89e3d1988eff40cfb7ef3e33b1db2795071
+  checksum: 10c0/09bb382c9aeffa7df7464423b0bec7d6396058d33249512662c6864d0e0b8dae6e95a7d624bca29be06fd39fbc82c9be6c925824a0fc9499be195cd4098c69ed
   languageName: node
   linkType: hard
 
-"@textlint/text-to-ast@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/text-to-ast@npm:16.1.3"
+"@textlint/text-to-ast@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/text-to-ast@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
-  checksum: 10c0/eaa6ce91eb8454c19ac8dc75398901abbac76dae0f5af955bad953446a710378679e55f070f6399974928206688a8d5fa0105b15f70a30bc143fd76a7de678a4
+    "@textlint/ast-node-types": "npm:16.2.0"
+  checksum: 10c0/f8fd79ae1a7ba7aff8d137b005aed375dde43ee11a8f8d0cde83e45ad2c18d10b63ab11691078c5eaf9f954af43ef3af81e68e163ac0d13431cec911bceed62e
   languageName: node
   linkType: hard
 
-"@textlint/textlint-plugin-markdown@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/textlint-plugin-markdown@npm:16.1.3"
+"@textlint/textlint-plugin-markdown@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/textlint-plugin-markdown@npm:16.2.0"
   dependencies:
-    "@textlint/markdown-to-ast": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
-  checksum: 10c0/c48921c5c993976a7ce099555278895a1e24de6ab21f770aa6c6bcb73d793f0b7e0588f9f14f682bcf2c292de18244776810f841dacd95fd01fb93aa311bceee
+    "@textlint/markdown-to-ast": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
+  checksum: 10c0/e9c5930f128b5150649e26f84547bf3b9f9ffa5edc1c287e06d835ddb05b5e2be89393d481cfb7c0411ff7d0c3c68f4207e2c9e01c985f9cec5b65feae966b36
   languageName: node
   linkType: hard
 
-"@textlint/textlint-plugin-text@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/textlint-plugin-text@npm:16.1.3"
+"@textlint/textlint-plugin-text@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/textlint-plugin-text@npm:16.2.0"
   dependencies:
-    "@textlint/text-to-ast": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
-  checksum: 10c0/44fb2379de8205afd874c9c89f53e4a77baae722e5d3575d08a6126561a0ac7f229bdec38b7d1b09489b7643ed00bfd45e3e21aba32a0a639bbc198ffc78053d
+    "@textlint/text-to-ast": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
+  checksum: 10c0/8c22c3c167f9bc978fe1ddb24769bb04ce8f881af72a4f9f6c6f77d819570f57c3473d52d0dc670cfc0114b9fd60bc16ee0df23d2bce47530f71f2b20585e166
   languageName: node
   linkType: hard
 
-"@textlint/types@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/types@npm:16.1.3"
+"@textlint/types@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/types@npm:16.2.0"
   dependencies:
-    "@textlint/ast-node-types": "npm:16.1.3"
-  checksum: 10c0/ca83d6a811251538c6e0d4371fc44b4ba5f0ab211b9deb52a134a495a7a6487870871a3e3980afcfba44fa1ead75c3f467a7e7f6698bab1220b20a986bb19ba4
+    "@textlint/ast-node-types": "npm:16.2.0"
+  checksum: 10c0/8e4f56362fe96651e3f37cdb57201a475d3de79f1d27cb5cb2a0f6df1fa13fe354a795766ae485bdd1d724deba6a28e0e1e6340edc55d529aa6399a6a776b6c7
   languageName: node
   linkType: hard
 
-"@textlint/utils@npm:16.1.3":
-  version: 16.1.3
-  resolution: "@textlint/utils@npm:16.1.3"
-  checksum: 10c0/0f21fc0be289d6d4f539edf7a68562845fec3258ebdd49984037f5f1658639078f8d24fc927d8580bcedf9a72ba41d118acb4506d213385474cb2c7a9c75cc14
+"@textlint/utils@npm:16.2.0":
+  version: 16.2.0
+  resolution: "@textlint/utils@npm:16.2.0"
+  checksum: 10c0/eca99758fa84c7dc6003cbf643923af20ca502f9069615d6d5b41000d5e921b60b6cd89af4691b68843ad21d0676565725c4d07b235acc78172a86330ebf6405
   languageName: node
   linkType: hard
 
@@ -2390,6 +2391,22 @@ __metadata:
   version: 2.0.0
   resolution: "@types/mdurl@npm:2.0.0"
   checksum: 10c0/cde7bb571630ed1ceb3b92a28f7b59890bb38b8f34cd35326e2df43eebfc74985e6aa6fd4184e307393bad8a9e0783a519a3f9d13c8e03788c0f98e5ec869c5e
+  languageName: node
+  linkType: hard
+
+"@types/mocha@npm:^10.0.10":
+  version: 10.0.10
+  resolution: "@types/mocha@npm:10.0.10"
+  checksum: 10c0/d2b8c48138cde6923493e42b38e839695eb42edd04629abe480a8f34c0e3f50dd82a55832c2e8d2b6e6f9e4deb492d7d733e600fbbdd5a0ceccbcfc6844ff9d5
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:^24.19.2":
+  version: 24.19.5
+  resolution: "@types/node@npm:24.19.5"
+  dependencies:
+    undici-types: "npm:>=7.24.0 <7.24.7"
+  checksum: 10c0/3f58465bcb7d413f0d1677a1d32b42a786e4649d02f0aeea185ba99b7cdfa881c1f491121ed05c57df1372249a26428a55d0f647fe60d6faacb394b659ce969a
   languageName: node
   linkType: hard
 
@@ -3401,6 +3418,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"commander@npm:^14.0.3":
+  version: 14.0.3
+  resolution: "commander@npm:14.0.3"
+  checksum: 10c0/755652564bbf56ff2ff083313912b326450d3f8d8c85f4b71416539c9a05c3c67dbd206821ca72635bf6b160e2afdefcb458e86b317827d5cb333b69ce7f1a24
+  languageName: node
+  linkType: hard
+
 "commander@npm:^15.0.0, commander@npm:^15.1.0":
   version: 15.1.0
   resolution: "commander@npm:15.1.0"
@@ -4097,6 +4121,13 @@ __metadata:
   version: 8.0.4
   resolution: "diff@npm:8.0.4"
   checksum: 10c0/7ee5d03926db4039be7252ac3b0abaae1bd122a2ca971e5ca7270e444e36ff83dd906fad1a719740ca347e97ed5dc8f458a76a8391dbcd7aff363bdafb348a00
+  languageName: node
+  linkType: hard
+
+"diff@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "diff@npm:9.0.0"
+  checksum: 10c0/a971cc88f66071a33bd3942db2f51b57d484e9856265ae45cf44fb28ab2fde91f132d9c26d8be0fb6082d2be94d29e1295c1adb251b7461935d6a2dd304cd161
   languageName: node
   linkType: hard
 
@@ -5277,7 +5308,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^4.3.2":
+"js-yaml@npm:^4.1.0, js-yaml@npm:^4.3.2":
   version: 4.3.3
   resolution: "js-yaml@npm:4.3.3"
   dependencies:
@@ -6026,6 +6057,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"prh@npm:^6.1.0":
+  version: 6.1.0
+  resolution: "prh@npm:6.1.0"
+  dependencies:
+    commander: "npm:^14.0.3"
+    diff: "npm:^9.0.0"
+    js-yaml: "npm:^4.1.0"
+  bin:
+    prh: bin/prh
+  checksum: 10c0/813cfe937ad91e7f4e3c7d77968d05150968cfaa5a3bb13f2be7389f45af356fb52c692dee0ccfb19676d1111d8f4868e69b2bef2af0c9d4c3784ad57fff1c2f
+  languageName: node
+  linkType: hard
+
 "proc-log@npm:^7.0.0":
   version: 7.0.0
   resolution: "proc-log@npm:7.0.0"
@@ -6647,7 +6691,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"textlint-rule-helper@npm:^2.2.4, textlint-rule-helper@npm:^2.3.0, textlint-rule-helper@npm:^2.3.1, textlint-rule-helper@npm:^2.6.0":
+"textlint-rule-helper@npm:^2.2.4, textlint-rule-helper@npm:^2.3.0, textlint-rule-helper@npm:^2.3.1, textlint-rule-helper@npm:^2.5.0, textlint-rule-helper@npm:^2.6.0":
   version: 2.6.0
   resolution: "textlint-rule-helper@npm:2.6.0"
   dependencies:
@@ -6914,6 +6958,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"textlint-rule-prh@npm:6.1.1":
+  version: 6.1.1
+  resolution: "textlint-rule-prh@npm:6.1.1"
+  dependencies:
+    "@babel/parser": "npm:^7.29.9"
+    "@types/mocha": "npm:^10.0.10"
+    "@types/node": "npm:^24.19.2"
+    prh: "npm:^6.1.0"
+    textlint-rule-helper: "npm:^2.5.0"
+  checksum: 10c0/698396519262da5da8de320e29a9105b8adf66240feae3f9447cac2052503adbf7fa9e83bf57aecd85532de34985e7140ea54bd40fdcf7ed9a7779b26ca57a5b
+  languageName: node
+  linkType: hard
+
 "textlint-rule-sentence-length@npm:^5.2.1":
   version: 5.2.1
   resolution: "textlint-rule-sentence-length@npm:5.2.1"
@@ -6938,22 +6995,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"textlint@npm:16.1.3":
-  version: 16.1.3
-  resolution: "textlint@npm:16.1.3"
+"textlint@npm:16.2.0":
+  version: 16.2.0
+  resolution: "textlint@npm:16.2.0"
   dependencies:
     "@modelcontextprotocol/server": "npm:^2.4.0"
-    "@textlint/config-loader": "npm:16.1.3"
-    "@textlint/feature-flag": "npm:16.1.3"
-    "@textlint/fixer-formatter": "npm:16.1.3"
-    "@textlint/kernel": "npm:16.1.3"
-    "@textlint/linter-formatter": "npm:16.1.3"
-    "@textlint/module-interop": "npm:16.1.3"
-    "@textlint/resolver": "npm:16.1.3"
-    "@textlint/textlint-plugin-markdown": "npm:16.1.3"
-    "@textlint/textlint-plugin-text": "npm:16.1.3"
-    "@textlint/types": "npm:16.1.3"
-    "@textlint/utils": "npm:16.1.3"
+    "@textlint/config-loader": "npm:16.2.0"
+    "@textlint/feature-flag": "npm:16.2.0"
+    "@textlint/fixer-formatter": "npm:16.2.0"
+    "@textlint/kernel": "npm:16.2.0"
+    "@textlint/linter-formatter": "npm:16.2.0"
+    "@textlint/module-interop": "npm:16.2.0"
+    "@textlint/resolver": "npm:16.2.0"
+    "@textlint/textlint-plugin-markdown": "npm:16.2.0"
+    "@textlint/textlint-plugin-text": "npm:16.2.0"
+    "@textlint/types": "npm:16.2.0"
+    "@textlint/utils": "npm:16.2.0"
     debug: "npm:^4.4.3"
     file-entry-cache: "npm:^10.1.4"
     glob: "npm:^13.0.7"
@@ -6962,7 +7019,7 @@ __metadata:
     zod: "npm:^4.6.7"
   bin:
     textlint: bin/textlint.js
-  checksum: 10c0/1b11307c5350d9cc593b6a28be48a768dbeb828c5a7ac1607b5b219d679a86e5e202b8ea1b7728b3eb91c1bd1d582f2e9d4119074e1f0556c1813cf7ac7a0320
+  checksum: 10c0/8d0d2fb82c21a033e721f6fc2088fbb880ddfa91b6d03d436c66ba2ac79fc3c693e925fbaaece0cbc15bd39896123d09afe7da859a6ec3255f98c4fc0df15b7e
   languageName: node
   linkType: hard
 
@@ -7071,6 +7128,13 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/ad09fdf7a756814dce65bc60c1657b40d44451346858eea230e10f2e95a289d9183b6e32e5c11e95acc0ccc214b4f36289dcad4bf1886b0adb84d711d336a430
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:>=7.24.0 <7.24.7":
+  version: 7.24.6
+  resolution: "undici-types@npm:7.24.6"
+  checksum: 10c0/d9cd8befb643ac904615c280a095ba4240531f6bb4a5e75a22a7483630ca8d3f1016d2ab6ace6ceda1f63b3a2db2fe037fafe121d6917a0187573aa548ff78ca
   languageName: node
   linkType: hard
 
