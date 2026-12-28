@@ -947,7 +947,7 @@ __metadata:
     "@d-zero/eslint-config": "npm:5.1.5"
     "@d-zero/lint-staged-config": "npm:5.1.5"
     "@d-zero/prettier-config": "npm:5.1.5"
-    "@d-zero/release-automation": "npm:0.2.1"
+    "@d-zero/release-automation": "npm:0.2.2"
     "@d-zero/textlint-config": "npm:5.1.5"
     "@d-zero/tsconfig": "npm:2.0.1"
     husky: "npm:9.1.7"
@@ -981,14 +981,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/release-automation@npm:0.2.1":
-  version: 0.2.1
-  resolution: "@d-zero/release-automation@npm:0.2.1"
+"@d-zero/release-automation@npm:0.2.2":
+  version: 0.2.2
+  resolution: "@d-zero/release-automation@npm:0.2.2"
   dependencies:
     yaml: "npm:2.9.1"
   bin:
     release-automation: dist/cli.js
-  checksum: 10c0/d3575ed73793999628dcbd576b4dd97fa1cfd5009547bdce320bc62cfb7ce54a41a63569117f4b79bd88ff9800083b7cd8f1311ff00e3618f0ac04b714b94e8b
+  checksum: 10c0/bb54d0f96e093d44295f3dc416f02ba70f6e3a5d4cdf4cba3b913f6877f8084fe08b6e2f333f9c9b87cb14e1569c9d2c212f37edd4bd36bbe5ec2011759ecde1
   languageName: node
   linkType: hard
 
