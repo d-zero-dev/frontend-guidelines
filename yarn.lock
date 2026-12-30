@@ -1061,13 +1061,13 @@ __metadata:
   linkType: hard
 
 "@es-joy/escodegen@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "@es-joy/escodegen@npm:5.0.1"
+  version: 5.0.2
+  resolution: "@es-joy/escodegen@npm:5.0.2"
   dependencies:
     "@es-joy/estraverse": "npm:^7.1.1"
     "@es-joy/esutils": "npm:^3.0.0"
-    "@es-joy/jsdoccomment": "npm:^1.1.0"
-    "@types/estree": "npm:^1.0.10"
+    "@es-joy/jsdoccomment": "npm:^1.2.14"
+    "@types/estree": "npm:^1.0.11"
     esprima: "npm:^4.0.1"
     optionator: "npm:^0.9.4"
     source-map: "npm:~0.8.0"
@@ -1077,7 +1077,7 @@ __metadata:
   bin:
     escodegen: ./bin/escodegen.js
     esgenerate: ./bin/esgenerate.js
-  checksum: 10c0/48f7c4da4346c916ed9cff31dbed79538891c83452bb371666262c99981a8bfd1e241e9c7142b33475c55e80ecf28f9a046b448d3dc374da86c9864182c58900
+  checksum: 10c0/cfbc444d9f52eb86c5e633218ba6b667d90f4758f3276dc4a6d99f06b857d853afd49573b1d3d4318d22db09f774266dbb0898f8e1d3498da35feb36e87c988a
   languageName: node
   linkType: hard
 
@@ -1089,15 +1089,15 @@ __metadata:
   linkType: hard
 
 "@es-joy/esutils@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "@es-joy/esutils@npm:3.0.0"
+  version: 3.0.1
+  resolution: "@es-joy/esutils@npm:3.0.1"
   dependencies:
-    "@types/estree": "npm:^1.0.9"
-  checksum: 10c0/23362e8800547f6e0c920a8698dd65218c8ffe8d5e713353fa52e386eb650685df4fdbd432c16dca057b5dfe18973b7880640e227e4999c2de4c08eb73c722a4
+    "@types/estree": "npm:^1.0.11"
+  checksum: 10c0/2733338c09060170748268a4299e17fca510b2aead772b1e04f52eb420c8303acc4d8182a9cbfdae6ff3a20127cbab2d86218b4fb49e97a086a46021331efda2
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.13":
+"@es-joy/jsdoccomment@npm:^1.2.14, @es-joy/jsdoccomment@npm:~1.2.13":
   version: 1.2.14
   resolution: "@es-joy/jsdoccomment@npm:1.2.14"
   dependencies:
@@ -2315,7 +2315,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/estree@npm:^1.0.10, @types/estree@npm:^1.0.11, @types/estree@npm:^1.0.6, @types/estree@npm:^1.0.9":
+"@types/estree@npm:^1.0.11, @types/estree@npm:^1.0.6, @types/estree@npm:^1.0.9":
   version: 1.0.11
   resolution: "@types/estree@npm:1.0.11"
   checksum: 10c0/1a3f48546509f10e6359eeabaf35e8f033aa0e170e1812348a6e819e8e3d0697b5121efba7fc4b4061ba1da98b74792ce225d52d0f22ed276eea5fdb2c6c71e3
@@ -3525,10 +3525,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"comment-parser@npm:1.4.11, comment-parser@npm:^1.4.0, comment-parser@npm:^1.4.1":
+"comment-parser@npm:1.4.11":
   version: 1.4.11
   resolution: "comment-parser@npm:1.4.11"
   checksum: 10c0/61a9aadde7c77ee013632fe8adc68e44cef9551eb43c5d3bd5e4f5b8d274bfc36bf8acce527ae350eb4aa8da7a7c380af129c1830ce14fbf645a30006eaad193
+  languageName: node
+  linkType: hard
+
+"comment-parser@npm:^1.4.0, comment-parser@npm:^1.4.1":
+  version: 1.4.12
+  resolution: "comment-parser@npm:1.4.12"
+  checksum: 10c0/95d01d92562fad808ff12070d58f7a2d6510394c5e92ea3edb22c239830757772896a45205578f31c402afc1c5a9088549a708cb27f0261de6cc5d8b9e7bd118
   languageName: node
   linkType: hard
 
@@ -5191,9 +5198,9 @@ __metadata:
   linkType: hard
 
 "html-entities@npm:^2.6.0":
-  version: 2.6.2
-  resolution: "html-entities@npm:2.6.2"
-  checksum: 10c0/0401514efc7e18e2df75474ef76844148ffb103e31b72eba6e1f7965fcc56ee4a0a2dae1bf6789689a3580f3ad79769dedb32b06d2285424c2e012bf5394fc08
+  version: 2.6.3
+  resolution: "html-entities@npm:2.6.3"
+  checksum: 10c0/803b3330a03602ab8e9f2af3bbcc05e2e11c26709905d2b240d189c3ee1140c64cab52322bd4a194cb4c24f05c891deee18eec18919ea143a579a9d3ac5ef208
   languageName: node
   linkType: hard
 
@@ -5414,11 +5421,11 @@ __metadata:
   linkType: hard
 
 "jsdoc-type-pratt-parser@npm:^9.0.0, jsdoc-type-pratt-parser@npm:~9.5.1":
-  version: 9.5.1
-  resolution: "jsdoc-type-pratt-parser@npm:9.5.1"
+  version: 9.5.2
+  resolution: "jsdoc-type-pratt-parser@npm:9.5.2"
   dependencies:
     "@types/estree": "npm:^1.0.9"
-  checksum: 10c0/72e1add2ee5fd91b171334baac7b12133aa7d2ab18ac6d8152f59df8733833c108ae5209e7731b33db58b2436aa18222059fcefd4c244898696fb8a2b97fe240
+  checksum: 10c0/63f69c7fc6db49752256b3e9c3145f5d8d7b33c7038b142b5c5cce73a51717ea7ae48fe8a1dccfeb41111d0b9057d118535c6e1d0ecb4764518a4e3a27b5a454
   languageName: node
   linkType: hard
 
@@ -5722,12 +5729,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.1, minimatch@npm:^9.0.9 || ^10.2.6 || ^11.0.12":
-  version: 11.0.27
-  resolution: "minimatch@npm:11.0.27"
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/91314bc21e5fe08565c1def06e0067018859c50eee7d512ba7c0c8cf97bb40f455fdc6279fddb26466b52577196b82693dc292a6214a180985bff11422ad5e66
+  checksum: 10c0/5b1e8c8c5452ad1f437a9140a45a91d57ad7252947aff1799ee99b9e998ff0da32c4547a9f1649233c0bc37333472f440f397a5dcb15bf14c3e0f46b01732f6b
   languageName: node
   linkType: hard
 
@@ -6745,9 +6752,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.2.1
-  resolution: "tar@npm:8.2.1"
-  checksum: 10c0/05d4f131464f5c969c9112a1a659b229196fe0db67ca718eba94b240270654edc1b634ad2d4ba3c2cb82b18edee924f2db1e51675f411fe9549deee98f7b601a
+  version: 8.2.2
+  resolution: "tar@npm:8.2.2"
+  checksum: 10c0/9a1e16ef4807cdb84dba9629dd55a23fa96fb1031cc2f6a51df464b58fe70a330c5d7cf9dd52fdd64948a2c996ca1dd7f4373247906637462b1e70f6572a29ba
   languageName: node
   linkType: hard
 
